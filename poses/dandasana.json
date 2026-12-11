@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Dandasana",
+  "de": "Stabpose",
+  "en": "Staff Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "dandasana.jpg",
+  "working": "Rumpf, Quadrizeps, Hüftbeuger, Schultern",
+  "stretch": "Oberschenkelrückseite, Waden",
+  "relax": "Nacken, Gesicht",
+  "steps_in": [
+    "Setze dich aufrecht auf den Boden, Beine gestreckt nach vorne.",
+    "Füße aktiv, Zehen ziehen Richtung Körper (Flex).",
+    "Hände neben die Hüften legen, Finger zeigen nach vorne, und leicht in den Boden drücken.",
+    "Wirbelsäule lang strecken, Brust öffnen, Schultern weg von den Ohren.",
+    "Blick geradeaus oder leicht nach unten."
+  ],
+  "in_pose": "Aufrecht sitzen, Beine aktiv, Rumpf stabil, gleichmäßig atmen.",
+  "atem": "Gleichmäßig atmen. Beim Einatmen die Wirbelsäule verlängern, beim Ausatmen die Beine aktiv halten.",
+  "steps_out": [
+    "Hände lösen und neben den Körper legen.",
+    "Knie leicht beugen und die Beine entspannen.",
+    "Optional in eine Vorbeuge oder zurück in eine entspannte Sitzposition gehen."
+  ],
+  "contra": "Akute Rückenprobleme, Ischias, starke Verspannungen in den Oberschenkeln.",
+  "steps_in_en": [
+    "Sit upright on the floor with legs extended straight forward.",
+    "Flex the feet, toes drawing toward the body.",
+    "Place hands beside the hips, fingers pointing forward, and gently press into the floor.",
+    "Lengthen the spine, open the chest, shoulders away from the ears.",
+    "Gaze straight ahead or slightly downward."
+  ],
+  "in_pose_en": "Sit tall, legs active, core stable, breathe evenly.",
+  "atem_en": "Breathe evenly. Lengthen the spine on the inhale, keep the legs active on the exhale.",
+  "steps_out_en": [
+    "Release the hands and place them beside the body.",
+    "Slightly bend the knees and relax the legs.",
+    "Optionally fold forward or return to a relaxed seated position."
+  ],
+  "contra_en": "Acute back problems, sciatica, severe hamstring tightness."
+}

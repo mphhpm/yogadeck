@@ -1,0 +1,43 @@
+{
+  "sanskrit": "Balasana",
+  "de": "Kindpose",
+  "en": "Child's Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "balasana.jpg",
+  "working": "leichte Schulterstabilisation",
+  "stretch": "Rücken, Hüften, Oberschenkel vorne, Gesäß",
+  "relax": "Nacken, Gesicht, Bauch",
+  "steps_in": [
+    "Knie dich auf den Boden, große Zehen zusammen, Knie hüftbreit oder weiter geöffnet.",
+    "Senke das Gesäß langsam zu den Fersen ab.",
+    "Beuge dich aus der Hüfte nach vorne und lege die Stirn auf den Boden.",
+    "Strecke die Arme nach vorne oder lege sie neben dem Körper ab.",
+    "Lass die Schultern und den Nacken vollständig entspannen."
+  ],
+  "in_pose": "Tief in den Rücken atmen. 30s–Min..",
+  "atem": "Langer Ausatem. Bauch gegen Oberschenkel atmen.",
+  "steps_out": [
+    "Platziere die Hände unter die Schultern.",
+    "Drücke dich langsam nach oben in den Vierfüßlerstand.",
+    "Setze dich zurück auf die Fersen oder richte dich vollständig auf.",
+    "Bewege die Wirbelsäule sanft, um sie zu mobilisieren."
+  ],
+  "contra": "Knieverletzungen, Schwangerschaft (Knie weit).",
+  "steps_in_en": [
+    "Kneel on the floor, big toes together, knees hip-width or wider.",
+    "Slowly lower the hips toward the heels.",
+    "Fold forward from the hips and rest the forehead on the floor.",
+    "Extend the arms forward or place them beside the body.",
+    "Completely relax the shoulders and neck."
+  ],
+  "steps_out_en": [
+    "Place the hands under the shoulders.",
+    "Slowly press up into tabletop position.",
+    "Sit back on the heels or fully rise up.",
+    "Gently move the spine to mobilize it."
+  ],
+  "in_pose_en": "Rest, breathe into the back, let go.",
+  "atem_en": "Calm, deep breathing into the back body.",
+  "contra_en": "Knee problems, late pregnancy, diarrhea."
+}

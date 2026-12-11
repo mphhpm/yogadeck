@@ -1,0 +1,43 @@
+{
+  "sanskrit": "Bhujangasana",
+  "de": "Kobrapose",
+  "en": "Cobra Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "bhujangasana.jpg",
+  "working": "Rückenstrecker, Gesäß, Schultern",
+  "stretch": "Bauch, Hüftbeuger, Brust",
+  "relax": "Gesicht, Nacken",
+  "steps_in": [
+    "Lege dich auf den Bauch, Beine gestreckt und Füße hüftbreit.",
+    "Platziere die Hände unter den Schultern, Ellbogen nah am Körper.",
+    "Drücke die Handflächen in den Boden und hebe mit der Einatmung die Brust an.",
+    "Halte den Unterbauch und die Hüften am Boden.",
+    "Strecke den Nacken lang und blicke leicht nach vorne oder oben."
+  ],
+  "in_pose": "Nacken lang. 3–5 Atemzüge, 2–3x.",
+  "atem": "Einatmen: Brust heben. Ausatmen: halten oder leicht absenken.",
+  "steps_out": [
+    "Atme aus und senke die Brust langsam und kontrolliert ab.",
+    "Lege die Wange auf die Matte und entspanne die Arme.",
+    "Optional: Gehe in die Kindpose, um den Rücken zu entlasten.",
+    "Wiederhole die Pose 2–3 x."
+  ],
+  "contra": "Schwangerschaft, frische OP, Bandscheibenprobleme.",
+  "steps_in_en": [
+    "Lie on the stomach, legs extended and feet hip-width.",
+    "Place the hands under the shoulders, elbows close to the body.",
+    "Press the palms into the floor and lift the chest on the inhale.",
+    "Keep the lower abdomen and hips on the floor.",
+    "Lengthen the neck and gaze slightly forward or upward."
+  ],
+  "steps_out_en": [
+    "Exhale and slowly and controlled lower the chest.",
+    "Rest the cheek on the mat and relax the arms.",
+    "Optionally go into Child's Pose to release the back.",
+    "Repeat the pose 2–3 times."
+  ],
+  "in_pose_en": "Open the chest, keep the shoulders relaxed, gaze forward.",
+  "atem_en": "Inhale to lift, exhale to lower or hold with steady breath.",
+  "contra_en": "Back injuries, pregnancy, carpal tunnel."
+}

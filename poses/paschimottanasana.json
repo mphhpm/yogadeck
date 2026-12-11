@@ -1,0 +1,24 @@
+{
+  "sanskrit": "Paschimottanasana",
+  "de": "Sitzende Vorbeuge",
+  "en": "Seated Forward Fold",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "paschimottanasana.jpg",
+  "working": "leichte Rückenaufrichtung",
+  "stretch": "Hamstrings, Rücken, Waden",
+  "relax": "Nacken, Schultern",
+  "steps_in": [
+    "Sitzend Beine strecken.",
+    "Einatmend Länge holen.",
+    "Ausatmend aus der Hüfte vorbeugen.",
+    "Hände zu Füßen/Schienbeinen."
+  ],
+  "in_pose": "Rücken möglichst lang. 8–12 Atemzüge.",
+  "atem": "Einatmen: Länge holen. Ausatmen: aus der Hüfte vorbeugen.",
+  "steps_out": [
+    "Einatmend aufrichten.",
+    "Knie anwinkeln."
+  ],
+  "contra": "Bandscheibenprobleme, starke Hamstring-Verletzungen."
+}

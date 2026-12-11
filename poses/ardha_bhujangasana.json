@@ -1,0 +1,39 @@
+{
+  "sanskrit": "Ardha Bhujangasana",
+  "de": "Kleine Kobra",
+  "en": "Little Cobra / Baby Cobra",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "ardha_bhujangasana.jpg",
+  "working": "Oberer Rücken, Schultern, Rumpf",
+  "stretch": "Brust, Bauch, Vorderseite der Schultern",
+  "relax": "Unterer Rücken, Beine",
+  "steps_in": [
+    "Lege dich auf den Bauch, Beine gestreckt, Füße hüftbreit.",
+    "Hände unter die Schultern legen, Ellbogen eng am Körper.",
+    "Beim Einatmen die Brust leicht anheben, Unterrippen und Hüften bleiben am Boden.",
+    "Schultern weg von den Ohren, Nacken lang, Blick nach vorne oder leicht nach unten."
+  ],
+  "in_pose": "Brust sanft öffnen, Rücken aktiv, ruhig atmen.",
+  "atem": "Einatmen zum Anheben, Ausatmen halten oder absenken.",
+  "steps_out": [
+    "Beim Ausatmen die Brust langsam absenken.",
+    "Wange auf die Matte legen und die Arme entspannen.",
+    "Optional in Kindpose oder Bauchlage entspannen."
+  ],
+  "contra": "Akute Rückenprobleme, Schwangerschaft, starke Nackenverspannungen.",
+  "steps_in_en": [
+    "Lie on the stomach, legs extended, feet hip-width.",
+    "Place hands under the shoulders, elbows close to the body.",
+    "On the inhale gently lift the chest, lower ribs and hips stay on the floor.",
+    "Shoulders away from the ears, neck long, gaze forward or slightly down."
+  ],
+  "in_pose_en": "Gently open the chest, activate the back, breathe calmly.",
+  "atem_en": "Inhale to lift, exhale to hold or lower.",
+  "steps_out_en": [
+    "On the exhale slowly lower the chest.",
+    "Rest the cheek on the mat and relax the arms.",
+    "Optionally relax in Child's Pose or prone position."
+  ],
+  "contra_en": "Acute back problems, pregnancy, severe neck tension."
+}

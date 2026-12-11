@@ -1,0 +1,17 @@
+{
+  "card": {
+    "width_mm": 63.5,
+    "height_mm": 88.9,
+    "inset_mm": 2.2
+  },
+  "layout": {
+    "front_image_height_mm": 52,
+    "front_dual_image_height_mm": 42,
+    "back_thumbnail_size_mm": 8,
+    "back_content_top_offset_mm": 16,
+    "back_footer_height_mm": 11,
+    "header_height_mm": 11,
+    "back_header_height_mm": 10,
+    "dir_header_height_mm": 12
+  }
+}

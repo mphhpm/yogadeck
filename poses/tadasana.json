@@ -1,0 +1,43 @@
+{
+  "sanskrit": "Tadasana",
+  "de": "Bergpose",
+  "en": "Mountain Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "tadasana.jpg",
+  "working": "Quadrizeps, Waden, Rückenstrecker, tiefer Bauch, Fußmuskeln",
+  "stretch": "leichte Dehnung Hüftbeuger & Brust",
+  "relax": "Schultern, Nacken, Arme",
+  "steps_in": [
+    "Stehe mit den Füßen hüftbreit oder zusammen, parallel und fest auf dem Boden.",
+    "Verteile das Gewicht gleichmäßig auf beiden Fußsohlen – vorne, hinten, innen und außen.",
+    "Spanne die Oberschenkel leicht an und halte die Knie weich (nicht durchgedrückt).",
+    "Richte das Becken neutral aus, senke das Steißbein leicht ab und strecke die Wirbelsäule nach oben.",
+    "Lass die Schultern bewusst von den Ohren weg sinken und halte die Arme locker neben dem Körper."
+  ],
+  "in_pose": "Ruhig atmen. Aufrichtung spüren. 5–10 Atemzüge.",
+  "atem": "Gleichmäßiger Atem. Einatmen: aufrichten. Ausatmen: Schultern entspannen.",
+  "steps_out": [
+    "Atme tief ein und lockere bewusst die Schultern und Arme.",
+    "Beuge die Knie leicht, um die Beine zu entspannen, und strecke sie dann wieder sanft.",
+    "Verlagere das Gewicht kurz von einem Fuß auf den anderen, um die Füße zu mobilisieren.",
+    "Schließe die Augen für einen Moment und spüre die Aufrichtung, bevor du die Pose verlässt."
+  ],
+  "contra": "Schwindel, Fußverletzungen. Bei niedrigem Blutdruck langsam aufstehen.",
+  "steps_in_en": [
+    "Stand with feet hip-width or together, parallel and firmly on the ground.",
+    "Distribute weight evenly across both soles – front, back, inner and outer.",
+    "Gently engage the thighs and keep the knees soft (not locked).",
+    "Align the pelvis neutrally, slightly lower the tailbone and lengthen the spine upward.",
+    "Consciously drop the shoulders away from the ears and keep the arms relaxed at the sides."
+  ],
+  "steps_out_en": [
+    "Take a deep breath and consciously relax the shoulders and arms.",
+    "Slightly bend the knees to release the legs, then gently straighten them again.",
+    "Shift the weight briefly from one foot to the other to mobilize the feet.",
+    "Close the eyes for a moment and feel the upright posture before leaving the pose."
+  ],
+  "in_pose_en": "Stand tall, breathe evenly, and feel the connection to the ground.",
+  "atem_en": "Natural, even breathing. Lengthen on the inhale, ground on the exhale.",
+  "contra_en": "None. With low blood pressure, stand up slowly."
+}

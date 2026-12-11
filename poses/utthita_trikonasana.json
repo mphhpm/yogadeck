@@ -1,0 +1,24 @@
+{
+  "sanskrit": "Utthita Trikonasana",
+  "de": "Gestrecktes Dreieck",
+  "en": "Extended Triangle Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "utthita_trikonasana.jpg",
+  "working": "Beine, Rumpf, Schultern",
+  "stretch": "seitliche Rumpfmuskulatur, Innenschenkel, Hamstrings",
+  "relax": "Nacken",
+  "steps_in": [
+    "Weiter Stand.",
+    "Aus der Hüfte neigen.",
+    "Untere Hand an Schienbein/Block.",
+    "Oberer Arm hoch."
+  ],
+  "in_pose": "Länge in der Seite. 5–8 Atemzüge pro Seite.",
+  "atem": "Einatmen: Länge in der Seite. Ausatmen: vertiefen.",
+  "steps_out": [
+    "Aufrichten.",
+    "Beine parallel."
+  ],
+  "contra": "Nackenprobleme, niedriger Blutdruck, Knie-/Hüftverletzungen."
+}

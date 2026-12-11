@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Virabhadrasana III",
+  "de": "Krieger III",
+  "en": "Warrior III",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "virabhadrasana_iii.jpg",
+  "working": "Standbein, Gesäß, Rumpf, Rücken, Schultern",
+  "stretch": "Hüftbeuger des gestreckten Beins, Brust",
+  "relax": "Nacken",
+  "steps_in": [
+    "Beginne in Tadasana oder aus Krieger I.",
+    "Verlagere das Gewicht auf ein Bein und hebe das andere Bein nach hinten.",
+    "Neige den Oberkörper parallel zum Boden, das gestreckte Bein bleibt auf Höhe der Hüfte.",
+    "Arme nach vorne oder neben dem Körper strecken, Blick nach unten oder nach vorne.",
+    "Halte das Standbein aktiv und den Rumpf stabil."
+  ],
+  "in_pose": "Balance halten, Körper in einer Linie, gleichmäßig atmen.",
+  "atem": "Ruhig und gleichmäßig atmen. Nicht die Luft anhalten.",
+  "steps_out": [
+    "Langsam das gestreckte Bein absenken und den Oberkörper aufrichten.",
+    "Zurück in Tadasana oder Krieger I kommen.",
+    "Seite wechseln."
+  ],
+  "contra": "Gleichgewichtsstörungen, Knöchel- oder Knieprobleme, hoher Blutdruck.",
+  "steps_in_en": [
+    "Start in Tadasana or from Warrior I.",
+    "Shift the weight onto one leg and lift the other leg back.",
+    "Hinge the torso forward until parallel to the floor, lifted leg stays at hip height.",
+    "Extend the arms forward or alongside the body, gaze down or forward.",
+    "Keep the standing leg active and the core stable."
+  ],
+  "in_pose_en": "Hold the balance, body in one line, breathe evenly.",
+  "atem_en": "Breathe calmly and evenly. Do not hold the breath.",
+  "steps_out_en": [
+    "Slowly lower the extended leg and lift the torso.",
+    "Return to Tadasana or Warrior I.",
+    "Switch sides."
+  ],
+  "contra_en": "Balance issues, ankle or knee problems, high blood pressure."
+}

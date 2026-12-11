@@ -1,0 +1,39 @@
+{
+  "sanskrit": "Uttana Shishosana",
+  "de": "Welpenpose",
+  "en": "Puppy Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "uttana_shishosana.jpg",
+  "working": "Schultern, oberer Rücken, Rumpf",
+  "stretch": "Brust, Schultern, Wirbelsäule, Arme",
+  "relax": "Unterer Rücken, Hüften",
+  "steps_in": [
+    "Beginne im Vierfüßlerstand, Handgelenke unter den Schultern, Knie unter den Hüften.",
+    "Halte die Hüften über den Knien und schiebe die Hände weit nach vorne.",
+    "Senke die Brust und die Stirn Richtung Boden, Arme bleiben gestreckt.",
+    "Halte die Wirbelsäule lang und die Schultern weg von den Ohren."
+  ],
+  "in_pose": "Brust öffnen, Wirbelsäule dehnen, ruhig atmen.",
+  "atem": "Tief und gleichmäßig atmen. Beim Ausatmen die Brust weiter senken.",
+  "steps_out": [
+    "Hände unter die Schultern zurückschieben.",
+    "Langsam in den Vierfüßlerstand oder in die Kindpose zurückkehren.",
+    "Schultern und Rücken kurz mobilisieren."
+  ],
+  "contra": "Schulter- oder Nackenverletzungen, hoher Blutdruck, Schwangerschaft (modifiziert).",
+  "steps_in_en": [
+    "Start on all fours, wrists under the shoulders, knees under the hips.",
+    "Keep the hips over the knees and walk the hands far forward.",
+    "Lower the chest and forehead toward the floor, arms remain extended.",
+    "Keep the spine long and the shoulders away from the ears."
+  ],
+  "in_pose_en": "Open the chest, lengthen the spine, breathe calmly.",
+  "atem_en": "Breathe deeply and evenly. Lower the chest further on the exhale.",
+  "steps_out_en": [
+    "Walk the hands back under the shoulders.",
+    "Slowly return to tabletop or Child's Pose.",
+    "Gently mobilize the shoulders and back."
+  ],
+  "contra_en": "Shoulder or neck injuries, high blood pressure, pregnancy (modified)."
+}

@@ -1,0 +1,23 @@
+{
+  "sanskrit": "Prasarita Padottanasana",
+  "de": "Breite Vorbeuge",
+  "en": "Wide-Legged Forward Fold",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "prasarita_padottanasana.jpg",
+  "working": "Beine, Rumpf",
+  "stretch": "Innenschenkel, Hamstrings, Rücken",
+  "relax": "Nacken",
+  "steps_in": [
+    "Weiter Stand, Füße parallel.",
+    "Aus der Hüfte vorbeugen.",
+    "Hände zum Boden oder Blöcke."
+  ],
+  "in_pose": "Länge im Rücken behalten. 5–10 Atemzüge.",
+  "atem": "Einatmen: Länge. Ausatmen: tiefer vorbeugen.",
+  "steps_out": [
+    "Einatmend aufrichten.",
+    "Füße zusammenführen."
+  ],
+  "contra": "Rückenprobleme (Knie beugen), niedriger RR (langsam aufstehen)."
+}

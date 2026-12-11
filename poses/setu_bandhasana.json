@@ -1,0 +1,22 @@
+{
+  "sanskrit": "Setu Bandhasana",
+  "de": "Brückenpose",
+  "en": "Bridge Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "setu_bandhasana.jpg",
+  "working": "Gesäß, Hamstrings, Rückenstrecker, Schultern",
+  "stretch": "Hüftbeuger, Brust, Bauch",
+  "relax": "Nacken",
+  "steps_in": [
+    "Rückenlage, Füße nah.",
+    "Gesäß heben, Wirbel für Wirbel.",
+    "Schulterblätter unterschieben."
+  ],
+  "in_pose": "Brust öffnen. 5–8 Atemzüge.",
+  "atem": "Einatmen: heben. Ausatmen: halten. Atem nicht anhalten.",
+  "steps_out": [
+    "Wirbel für Wirbel absenken."
+  ],
+  "contra": "Nackenverletzungen, Rückenschmerzen, Schulterprobleme."
+}

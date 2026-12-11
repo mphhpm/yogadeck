@@ -1,0 +1,43 @@
+{
+  "sanskrit": "Adho Mukha Svanasana",
+  "de": "Herabschauender Hund",
+  "en": "Downward-Facing Dog",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "adho_mukha_svanasana.jpg",
+  "working": "Schultern, Arme, Rumpf, Hamstrings",
+  "stretch": "Hamstrings, Waden, Wirbelsäule, Schultern",
+  "relax": "Nacken",
+  "steps_in": [
+    "Beginne im Vierfüßlerstand, Hände etwas vor den Schultern, Knie unter den Hüften.",
+    "Stelle die Zehen unter und hebe die Hüften nach oben und hinten.",
+    "Strecke die Beine (Knie dürfen weich bleiben) und drücke die Fersen fest Richtung Boden.",
+    "Strecke die Arme, schiebe die Schultern weg von den Ohren.",
+    "Lass den Kopf zwischen den Armen hängen und richte den Blick zu den Füßen."
+  ],
+  "in_pose": "Wirbelsäule lang, Fersen am Boden, Kopf hängt nach unten. 5–10 Atemzüge.",
+  "atem": "Tiefer Atem. Einatmen: Wirbelsäule lang. Ausatmen: Fersen fest am Boden.",
+  "steps_out": [
+    "Beuge die Knie und senke sie langsam zum Boden ab.",
+    "Kehre in den Vierfüßlerstand zurück.",
+    "Optional: Gehe in die Kindpose, um zu entspannen.",
+    "Schüttle die Hände und Handgelenke aus."
+  ],
+  "contra": "Handgelenke, Schultern, hoher RR, Glaukom, späte Schwangerschaft.",
+  "steps_in_en": [
+    "Start on all fours, hands slightly in front of the shoulders, knees under the hips.",
+    "Tuck the toes and lift the hips up and back.",
+    "Straighten the legs (knees may stay soft) and press the heels firmly toward the floor.",
+    "Lengthen the arms, push the shoulders away from the ears.",
+    "Let the head hang between the arms and gaze toward the feet."
+  ],
+  "steps_out_en": [
+    "Bend the knees and slowly lower them to the floor.",
+    "Return to tabletop position.",
+    "Optionally go into Child's Pose to relax.",
+    "Shake out the hands and wrists."
+  ],
+  "in_pose_en": "Lengthen the spine, press the heels down, breathe evenly.",
+  "atem_en": "Inhale lengthen, exhale deepen the pose.",
+  "contra_en": "Wrist, shoulder or hamstring injuries, high blood pressure, late pregnancy."
+}

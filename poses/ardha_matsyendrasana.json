@@ -1,0 +1,24 @@
+{
+  "sanskrit": "Ardha Matsyendrasana",
+  "de": "Halbe Drehsitz",
+  "en": "Half Lord of the Fishes",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "ardha_matsyendrasana.jpg",
+  "working": "schräge Bauchmuskeln, Rücken",
+  "stretch": "Wirbelsäule, Schultern, Hüften",
+  "relax": "Gesicht",
+  "steps_in": [
+    "Sitzend ein Bein anwinkeln.",
+    "Fuß außen neben dem anderen Knie.",
+    "Einatmend Länge, ausatmend drehen.",
+    "Hand am Boden oder Knie."
+  ],
+  "in_pose": "Länge behalten, nicht forciert. 5–8 Atemzüge pro Seite.",
+  "atem": "Einatmen: Länge holen. Ausatmen: drehen.",
+  "steps_out": [
+    "Zur Mitte zurückdrehen.",
+    "Beine wechseln."
+  ],
+  "contra": "Bandscheibenprobleme, akute Rückenschmerzen."
+}

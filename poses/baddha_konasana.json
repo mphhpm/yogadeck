@@ -1,0 +1,23 @@
+{
+  "sanskrit": "Baddha Konasana",
+  "de": "Schmetterling",
+  "en": "Bound Angle Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "baddha_konasana.jpg",
+  "working": "leichte Aufrichtung",
+  "stretch": "Innenschenkel, Leisten, Hüften",
+  "relax": "Schultern, Gesicht",
+  "steps_in": [
+    "Fußsohlen zusammen.",
+    "Knie nach außen.",
+    "Wirbelsäule aufrichten."
+  ],
+  "in_pose": "Knie dürfen gestützt werden. 8–12 Atemzüge.",
+  "atem": "Einatmen: aufrichten. Ausatmen: Knie weiter öffnen.",
+  "steps_out": [
+    "Knie stützen und schließen.",
+    "Beine strecken."
+  ],
+  "contra": "Knie-/Hüftverletzungen, Leistenprobleme."
+}

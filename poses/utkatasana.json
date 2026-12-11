@@ -1,0 +1,43 @@
+{
+  "sanskrit": "Utkatasana",
+  "de": "Stuhlpose",
+  "en": "Chair Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "utkatasana.jpg",
+  "working": "Quadrizeps, Gesäß, Rumpf, Schultern",
+  "stretch": "Waden, Brust",
+  "relax": "Nacken",
+  "steps_in": [
+    "Stehe in Tadasana, Füße zusammen oder hüftbreit.",
+    "Beuge die Knie und schiebe das Gesäß nach hinten, als würdest du dich auf einen Stuhl setzen.",
+    "Hebe die Arme nach oben, rotiere sie nach innen, sodass die Handflächen zueinander zeigen.",
+    "Halte die Fersen fest am Boden und das Gewicht in den Fersen.",
+    "Halte den Rumpf aufrecht und die Brust geöffnet."
+  ],
+  "in_pose": "Brust heben, Knie nicht über Zehen. 5–8 Atemzüge.",
+  "atem": "Einatmen: Arme hoch. Ausatmen: tiefer sitzen. Fersen am Boden.",
+  "steps_out": [
+    "Strecke die Beine langsam und kontrolliert.",
+    "Senke die Arme neben den Körper.",
+    "Kehre in Tadasana zurück.",
+    "Schüttle die Beine aus, um sie zu entspannen."
+  ],
+  "contra": "Knieprobleme, akute Rückenschmerzen.",
+  "steps_in_en": [
+    "Stand in Tadasana, feet together or hip-width.",
+    "Bend the knees and send the hips back as if sitting into a chair.",
+    "Raise the arms upward, rotate them inward so the palms face each other.",
+    "Keep the heels firmly on the ground and the weight in the heels.",
+    "Keep the torso upright and the chest open."
+  ],
+  "steps_out_en": [
+    "Slowly and controlled straighten the legs.",
+    "Lower the arms beside the body.",
+    "Return to Tadasana.",
+    "Shake out the legs to release them."
+  ],
+  "in_pose_en": "Sit back, lift the chest, keep the heels grounded.",
+  "atem_en": "Steady breathing. Do not hold the breath.",
+  "contra_en": "Knee problems, low blood pressure."
+}

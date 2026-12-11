@@ -1,0 +1,24 @@
+{
+  "sanskrit": "Anjaneyasana",
+  "de": "Tiefer Ausfallschritt",
+  "en": "Low Lunge",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "anjaneyasana.jpg",
+  "working": "vorderes Bein, Gesäß, Rumpf",
+  "stretch": "Hüftbeuger des hinteren Beins, Oberschenkel",
+  "relax": "Schultern",
+  "steps_in": [
+    "Aus Down-Dog oder Stand in Ausfallschritt.",
+    "Hinteres Knie absetzen.",
+    "Becken absenken.",
+    "Arme optional hoch."
+  ],
+  "in_pose": "Hüfte tief, vorderes Knie über Knöchel. 5–8 Atemzüge.",
+  "atem": "Einatmen: Brust öffnen. Ausatmen: Hüfte weiter absenken.",
+  "steps_out": [
+    "Hände zum Boden.",
+    "In Down-Dog oder stehend zurück."
+  ],
+  "contra": "Knieverletzungen (Polster nutzen), akute Hüftprobleme."
+}

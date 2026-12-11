@@ -1,0 +1,24 @@
+{
+  "sanskrit": "Marjaryasana-Bitilasana",
+  "de": "Katze-Kuh",
+  "en": "Cat-Cow",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": null,
+  "img_cat": "marjaryasana.jpg",
+  "img_cow": "bitilasana.jpg",
+  "working": "Rückenstrecker (Kuh), Bauch (Katze)",
+  "stretch": "Rücken, Bauch, Schultern",
+  "relax": "Nacken",
+  "steps_in": [
+    "Vierfüßlerstand.",
+    "Einatmend: Bauch senken, Blick hoch (Kuh).",
+    "Ausatmend: Rücken runden, Blick zum Bauch (Katze)."
+  ],
+  "in_pose": "Fließend mit dem Atem. 8–12 Wiederholungen.",
+  "atem": "Mit dem Atem fließen: Einatmen Kuh, Ausatmen Katze.",
+  "steps_out": [
+    "In neutralen Vierfüßler oder Kindpose."
+  ],
+  "contra": "Akute Handgelenks- oder Knieprobleme (Varianten nutzen)."
+}

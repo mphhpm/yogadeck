@@ -1,0 +1,24 @@
+{
+  "sanskrit": "Savasana",
+  "de": "Totenpose",
+  "en": "Corpse Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "savasana.jpg",
+  "working": "keine",
+  "stretch": "keine",
+  "relax": "gesamter Körper",
+  "steps_in": [
+    "Rückenlage, Beine leicht geöffnet.",
+    "Arme neben Körper, Handflächen hoch.",
+    "Augen zu."
+  ],
+  "in_pose": "Einfach liegen und atmen. 3–10 Min.",
+  "atem": "Natürlicher Atem. Nichts kontrollieren, einfach beobachten.",
+  "steps_out": [
+    "Finger/Zehen bewegen.",
+    "Auf Seite rollen.",
+    "Aufrichten."
+  ],
+  "contra": "Späte Schwangerschaft (Seitenlage), starke Rückenschmerzen."
+}

@@ -1,0 +1,43 @@
+{
+  "sanskrit": "Virabhadrasana II",
+  "de": "Krieger II",
+  "en": "Warrior II",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "virabhadrasana_ii.jpg",
+  "working": "Quadrizeps (vorne), Gesäß, Schultern, Rumpf",
+  "stretch": "Innenschenkel, Hüftbeuger hinten, Brust",
+  "relax": "Nacken, Gesicht",
+  "steps_in": [
+    "Beginne in Tadasana und mache einen weiten Ausfallschritt (ca. 1–1,2 m).",
+    "Drehe den hinteren Fuß um 45–90° nach außen, den vorderen Fuß zeigt nach vorne.",
+    "Beuge das vordere Knie so, dass es genau über dem Knöchel steht (nicht über die Zehen hinaus).",
+    "Strecke beide Arme parallel zum Boden aus, Handflächen nach unten.",
+    "Drehe den Kopf und blicke über die vordere Hand, halte den Rumpf aufrecht."
+  ],
+  "in_pose": "Schultern entspannt. 5–8 Atemzüge pro Seite.",
+  "atem": "Einatmen: Länge holen. Ausatmen: in die Beugung sinken.",
+  "steps_out": [
+    "Atme ein und strecke beide Beine langsam und kontrolliert.",
+    "Senke die Arme bewusst nach unten neben den Körper.",
+    "Drehe den hinteren Fuß parallel und schiebe die Füße zusammen.",
+    "Kehre in Tadasana zurück und wiederhole auf der anderen Seite."
+  ],
+  "contra": "Knieverletzungen, Hüftprobleme, Schulterimpingement.",
+  "steps_in_en": [
+    "Start in Tadasana and take a wide lunge (approx. 1–1.2 m).",
+    "Turn the back foot 45–90° outward, the front foot points forward.",
+    "Bend the front knee so it is directly above the ankle (not past the toes).",
+    "Extend both arms parallel to the floor, palms facing down.",
+    "Turn the head and gaze over the front hand, keep the torso upright."
+  ],
+  "steps_out_en": [
+    "Inhale and slowly and controlled straighten both legs.",
+    "Consciously lower the arms down beside the body.",
+    "Turn the back foot parallel and bring the feet together.",
+    "Return to Tadasana and repeat on the other side."
+  ],
+  "in_pose_en": "Hold the lunge, keep the front knee aligned, gaze steady.",
+  "atem_en": "Steady breathing. Do not hold the breath.",
+  "contra_en": "Knee or hip problems, high blood pressure."
+}

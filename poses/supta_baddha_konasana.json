@@ -1,0 +1,24 @@
+{
+  "sanskrit": "Supta Baddha Konasana",
+  "de": "Liegender Schmetterling",
+  "en": "Reclined Bound Angle",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "supta_baddha_konasana.jpg",
+  "working": "leichte Stabilisation",
+  "stretch": "Innenschenkel, Leisten, Hüften",
+  "relax": "gesamter Körper",
+  "steps_in": [
+    "Rückenlage.",
+    "Fußsohlen zusammen, Knie fallen lassen.",
+    "Arme neben dem Körper.",
+    "Optional Kissen unter Knie."
+  ],
+  "in_pose": "Tief atmen. 1–5 Min..",
+  "atem": "Tiefer Bauchatem. Langer Ausatem zur Entspannung.",
+  "steps_out": [
+    "Knie mit Händen schließen.",
+    "Beine strecken."
+  ],
+  "contra": "Knie-/Hüftverletzungen (Unterstützung nutzen)."
+}

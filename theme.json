@@ -1,0 +1,124 @@
+{
+  "name": "Default Yoga Card Theme",
+  "version": "1v1.0.3",
+  "colors": {
+    "background": "#FFFFFF",
+    "text": "#111111",
+    "header_background": "#212121",
+    "header_text": "#FFFFFF",
+    "accent_working": "#C62828",
+    "accent_stretch": "#1565C0",
+    "accent_relax": "#616161",
+    "level_beginner": "#2E7D32",
+    "level_intermediate": "#F9A825",
+    "level_text_light": "#FFFFFF",
+    "level_text_dark": "#111111",
+    "line": "#E0E0E0",
+    "footer_contra": "#FFF3E0",
+    "footer_sequence": "#E8F5E9"
+  },
+  "fonts": {
+    "dir_title": {
+      "name": "LiberationSans-Bold",
+      "size": 8.5
+    },
+    "dir_subtitle": {
+      "name": "LiberationSans-Bold",
+      "size": 6
+    },
+    "dir_heading": {
+      "name": "LiberationSans-Bold",
+      "size": 5.5
+    },
+    "dir_entry_number": {
+      "name": "LiberationSans-Bold",
+      "size": 4.0
+    },
+    "dir_entry_name": {
+      "name": "LiberationSans",
+      "size": 3.6
+    },
+    "dir_badge": {
+      "name": "LiberationSans-Bold",
+      "size": 3.0
+    },
+    "dir_footer": {
+      "name": "LiberationSans",
+      "size": 3.4
+    },
+    "header_title": {
+      "name": "LiberationSans-Bold",
+      "size": 6.2
+    },
+    "header_title_long": {
+      "name": "LiberationSans-Bold",
+      "size": 5.6
+    },
+    "header_subtitle": {
+      "name": "LiberationSans-Bold",
+      "size": 4.2
+    },
+    "level_badge": {
+      "name": "LiberationSans-Bold",
+      "size": 3.6
+    },
+    "section_title": {
+      "name": "LiberationSans-Bold",
+      "size": 5.0
+    },
+    "body": {
+      "name": "LiberationSans",
+      "size": 3.7
+    },
+    "muscle_title": {
+      "name": "LiberationSans-Bold",
+      "size": 4.2
+    },
+    "muscle_body": {
+      "name": "LiberationSans",
+      "size": 3.3
+    },
+    "back_header_title": {
+      "name": "LiberationSans-Bold",
+      "size": 5.8
+    },
+    "back_header_sub": {
+      "name": "LiberationSans-Bold",
+      "size": 3.6
+    },
+    "footer_title": {
+      "name": "LiberationSans-Bold",
+      "size": 3.8
+    },
+    "footer_body": {
+      "name": "LiberationSans",
+      "size": 3.3
+    },
+    "sun_title": {
+      "name": "LiberationSans-Bold",
+      "size": 6.2
+    },
+    "sun_subtitle": {
+      "name": "LiberationSans-Bold",
+      "size": 4.2
+    },
+    "sun_section": {
+      "name": "LiberationSans-Bold",
+      "size": 4.4
+    },
+    "sun_body": {
+      "name": "LiberationSans",
+      "size": 3.5
+    }
+  },
+  "font_files": {
+    "LiberationSans": {
+      "windows": "arial.ttf",
+      "linux": "/usr/share/fonts/truetype/liberation2/LiberationSans-Regular.ttf"
+    },
+    "LiberationSans-Bold": {
+      "windows": "arialbd.ttf",
+      "linux": "/usr/share/fonts/truetype/liberation2/LiberationSans-Bold.ttf"
+    }
+  }
+}

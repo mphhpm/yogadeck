@@ -1,0 +1,23 @@
+{
+  "sanskrit": "Malasana",
+  "de": "Hocke / Garland",
+  "en": "Garland Pose / Yogi Squat",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "malasana.jpg",
+  "working": "Beine, Rumpf, Fußmuskeln",
+  "stretch": "Hüften, Leisten, Waden, Rücken",
+  "relax": "Schultern",
+  "steps_in": [
+    "Füße etwas breiter als hüftbreit, Zehen leicht aus.",
+    "In die Hocke absenken.",
+    "Ellbogen gegen Knie, Hände vor der Brust."
+  ],
+  "in_pose": "Ferse möglichst am Boden. 5–10 Atemzüge.",
+  "atem": "Einatmen: aufrichten. Ausatmen: tiefer in die Hocke.",
+  "steps_out": [
+    "Hände zum Boden.",
+    "Langsam aufrichten oder in Vorbeuge."
+  ],
+  "contra": "Knieprobleme, akute Hüftschmerzen."
+}

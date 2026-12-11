@@ -1,0 +1,39 @@
+{
+  "sanskrit": "Uttanasana",
+  "de": "Stehende Vorbeuge",
+  "en": "Standing Forward Fold",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "uttanasana.jpg",
+  "working": "Rumpf, Oberschenkel, Gesäß",
+  "stretch": "Oberschenkelrückseite, Waden, unterer Rücken",
+  "relax": "Nacken, Schultern",
+  "steps_in": [
+    "Stehe in Tadasana, Füße hüftbreit oder zusammen.",
+    "Beim Ausatmen aus der Hüfte nach vorne beugen, Oberkörper über die Beine legen.",
+    "Kopf entspannt hängen lassen, Hände Richtung Boden oder an die Unterschenkel.",
+    "Knie leicht weich lassen, falls die Oberschenkelrückseite verspannt ist."
+  ],
+  "in_pose": "Vorbeuge halten, Rücken lang, gleichmäßig atmen.",
+  "atem": "Tief und ruhig atmen. Beim Ausatmen weiter in die Vorbeuge sinken.",
+  "steps_out": [
+    "Hände auf die Unterschenkel oder Oberschenkel legen.",
+    "Mit geradem Rücken langsam aufrichten.",
+    "Zurück in Tadasana kommen."
+  ],
+  "contra": "Akute Rückenprobleme, hoher Blutdruck, Ischias, Schwangerschaft (modifiziert).",
+  "steps_in_en": [
+    "Stand in Tadasana, feet hip-width or together.",
+    "On the exhale hinge forward from the hips, folding the torso over the legs.",
+    "Let the head hang relaxed, hands toward the floor or on the shins.",
+    "Keep the knees slightly soft if the hamstrings are tight."
+  ],
+  "in_pose_en": "Hold the forward fold, keep the back long, breathe evenly.",
+  "atem_en": "Breathe deeply and calmly. Sink deeper into the fold on the exhale.",
+  "steps_out_en": [
+    "Place hands on the shins or thighs.",
+    "Slowly rise up with a straight back.",
+    "Return to Tadasana."
+  ],
+  "contra_en": "Acute back problems, high blood pressure, sciatica, pregnancy (modified)."
+}

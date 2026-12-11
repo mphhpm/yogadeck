@@ -1,0 +1,25 @@
+{
+  "sanskrit": "Virabhadrasana I",
+  "de": "Krieger I",
+  "en": "Warrior I",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "virabhadrasana_i.jpg",
+  "working": "Quadrizeps vorne, Gesäß, Schultern, Rumpf",
+  "stretch": "Hüftbeuger hinten, Brust, Schultern",
+  "relax": "Nacken",
+  "steps_in": [
+    "Ausfallschritt, hinterer Fuß ca. 45°.",
+    "Vorderes Knie beugen.",
+    "Arme nach oben strecken.",
+    "Blick nach vorne/oben."
+  ],
+  "in_pose": "Becken quadratisch. 5–8 Atemzüge pro Seite.",
+  "atem": "Einatmen: Arme und Brust heben. Ausatmen: Hüfte tiefer.",
+  "steps_out": [
+    "Arme senken.",
+    "Beine strecken.",
+    "In Tadasana."
+  ],
+  "contra": "Knieprobleme, Schulterimpingement, hoher Blutdruck (Blick nicht zu stark nach oben)."
+}

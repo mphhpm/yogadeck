@@ -1,0 +1,25 @@
+{
+  "sanskrit": "Vrksasana",
+  "de": "Baumpose",
+  "en": "Tree Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "vrksasana.jpg",
+  "working": "Standbein (Quads, Gesäß, Fuß), Rumpf",
+  "stretch": "Hüfte & Leiste gebeugtes Bein",
+  "relax": "Gesicht, Nacken",
+  "steps_in": [
+    "Gewicht auf ein Bein.",
+    "Fuß an Innenseite (nie Knie).",
+    "Hände vor Brust oder hoch.",
+    "Blick auf Punkt."
+  ],
+  "in_pose": "Standbein fest. 5–8 Atemzüge pro Seite.",
+  "atem": "Ruhiger, gleichmäßiger Atem. Fokus auf Standbein und Balance.",
+  "steps_out": [
+    "Hände zuerst.",
+    "Fuß absenken.",
+    "In Tadasana."
+  ],
+  "contra": "Gleichgewichtsstörungen, Knieprobleme, Schwindel."
+}

@@ -1,0 +1,24 @@
+{
+  "sanskrit": "Salabhasana",
+  "de": "Heuschrecke",
+  "en": "Locust Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "salabhasana.jpg",
+  "working": "Rückenstrecker, Gesäß, Hamstrings, Schultern",
+  "stretch": "Bauch, Brust",
+  "relax": "Nacken",
+  "steps_in": [
+    "Bauchlage, Arme neben dem Körper.",
+    "Einatmend Brust, Arme und Beine heben.",
+    "Blick leicht nach vorne."
+  ],
+  "in_pose": "Länge, nicht Höhe. 3–5 Atemzüge, 2–3x.",
+  "atem": "Einatmen: heben. Ausatmen: halten oder absenken.",
+  "steps_out": [
+    "Absenken.",
+    "Wange ablegen.",
+    "Gegebenenfalls Kindpose."
+  ],
+  "contra": "Rückenverletzungen, Schwangerschaft, hoher RR."
+}

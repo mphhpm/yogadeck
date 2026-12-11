@@ -1,0 +1,39 @@
+{
+  "sanskrit": "Virasana",
+  "de": "Heldenpose",
+  "en": "Hero Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "virasana.jpg",
+  "working": "Quadrizeps, Hüftbeuger, Rumpf",
+  "stretch": "Knöchel, Fußrücken, Schienbein",
+  "relax": "Schultern, Nacken",
+  "steps_in": [
+    "Knie dich hin, Knie zusammen, Füße etwas weiter als hüftbreit.",
+    "Setze dich langsam zwischen die Fersen, Gesäß auf den Boden.",
+    "Halte die Wirbelsäule aufrecht, Hände vor der Brust oder auf den Oberschenkeln.",
+    "Falls das Gesäß den Boden nicht erreicht, unterlege mit einem Block."
+  ],
+  "in_pose": "Aufrecht sitzen, Atmung ruhig, Knöchel und Füße entspannt dehnen.",
+  "atem": "Ruhig und gleichmäßig atmen.",
+  "steps_out": [
+    "Hände neben den Körper stützen.",
+    "Langsam nach vorne in den Vierfüßlerstand oder aufstehen.",
+    "Füße und Knöchel kurz ausschütteln."
+  ],
+  "contra": "Knieprobleme, Knöchelverletzungen, starke Verspannungen in den Oberschenkeln.",
+  "steps_in_en": [
+    "Kneel with knees together, feet slightly wider than hip-width.",
+    "Slowly sit back between the heels, buttocks on the floor.",
+    "Keep the spine upright, hands in prayer or on the thighs.",
+    "If the hips don't reach the floor, use a block."
+  ],
+  "in_pose_en": "Sit tall, breathe calmly, gently stretch the ankles and feet.",
+  "atem_en": "Breathe calmly and evenly.",
+  "steps_out_en": [
+    "Support with the hands beside the body.",
+    "Slowly come forward into tabletop or stand up.",
+    "Shake out the feet and ankles."
+  ],
+  "contra_en": "Knee problems, ankle injuries, severe thigh tightness."
+}
