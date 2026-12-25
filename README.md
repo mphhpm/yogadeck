@@ -4,6 +4,6 @@ This project generates a print-ready deck of yoga pose cards. Each card shows an
 # create the yogadeck
 ```
 #
-# run the command below and find the generated in the output folder
+# run the command below and find the generated deck in the output folder
 python create_yoga_cards.py 
 ```
