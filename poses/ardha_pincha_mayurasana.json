@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Ardha Pincha Mayurasana",
+  "de": "Delfinpose",
+  "en": "Dolphin Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "ardha_pincha_mayurasana.jpg",
+  "working": "Schultern, oberer Rücken, Rumpf, Beine",
+  "stretch": "Schultern, Brust, Oberschenkelrückseite, Waden",
+  "relax": "Nacken",
+  "steps_in": [
+    "Beginne im Vierfüßlerstand, Unterarme auf den Boden legen, Ellbogen unter den Schultern.",
+    "Tuck die Zehen und hebe die Hüften nach oben und hinten.",
+    "Strecke die Beine (Knie dürfen leicht weich bleiben) und drücke die Fersen Richtung Boden.",
+    "Kopf zwischen den Armen hängen lassen, Blick zu den Füßen.",
+    "Schultern weg von den Ohren schieben."
+  ],
+  "in_pose": "Hüften hoch, Wirbelsäule lang, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Beim Ausatmen die Hüften weiter nach oben schieben.",
+  "steps_out": [
+    "Knie langsam zum Boden senken.",
+    "Zurück in den Vierfüßlerstand kommen.",
+    "Optional in Kindpose entspannen."
+  ],
+  "contra": "Schulter- oder Nackenverletzungen, hoher Blutdruck, Schwangerschaft (modifiziert).",
+  "steps_in_en": [
+    "Start on all fours, place the forearms on the floor with elbows under the shoulders.",
+    "Tuck the toes and lift the hips up and back.",
+    "Straighten the legs (knees may stay soft) and press the heels toward the floor.",
+    "Let the head hang between the arms, gaze toward the feet.",
+    "Push the shoulders away from the ears."
+  ],
+  "in_pose_en": "Hips high, spine long, breathe evenly.",
+  "atem_en": "Breathe calmly. Lift the hips higher on the exhale.",
+  "steps_out_en": [
+    "Slowly lower the knees to the floor.",
+    "Return to tabletop position.",
+    "Optionally relax in Child's Pose."
+  ],
+  "contra_en": "Shoulder or neck injuries, high blood pressure, pregnancy (modified)."
+}

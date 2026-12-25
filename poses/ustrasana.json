@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Ustrasana",
+  "de": "Kamelpose",
+  "en": "Camel Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "ustrasana.jpg",
+  "working": "Oberschenkel, Gesäß, Rumpf",
+  "stretch": "Brust, Bauch, Hüftbeuger, Oberschenkelvorderseite",
+  "relax": "Nacken",
+  "steps_in": [
+    "Knie dich auf die Matte, Knie hüftbreit, Zehen eingezogen oder ausgestreckt.",
+    "Hände an die Hüften legen und die Hüften nach vorne schieben.",
+    "Beim Einatmen den Oberkörper nach hinten beugen und die Hände zu den Fersen führen.",
+    "Kopf nach hinten fallen lassen oder den Nacken lang halten.",
+    "Schultern weg von den Ohren, Brust öffnen."
+  ],
+  "in_pose": "Hüften über den Knien halten, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Beim Einatmen die Brust weiter öffnen.",
+  "steps_out": [
+    "Hände zurück an die Hüften bringen.",
+    "Langsam mit geradem Rücken aufrichten.",
+    "In Kindpose oder Sitzposition entspannen."
+  ],
+  "contra": "Knie- oder Rückenprobleme, hoher oder niedriger Blutdruck, Nackenverletzungen.",
+  "steps_in_en": [
+    "Kneel on the mat, knees hip-width, toes tucked or extended.",
+    "Place hands on the hips and push the hips forward.",
+    "On the inhale arch the torso backward and reach the hands to the heels.",
+    "Let the head drop back or keep the neck long.",
+    "Shoulders away from the ears, open the chest."
+  ],
+  "in_pose_en": "Keep the hips over the knees, breathe evenly.",
+  "atem_en": "Breathe calmly. Open the chest further on the inhale.",
+  "steps_out_en": [
+    "Bring the hands back to the hips.",
+    "Slowly rise up with a straight back.",
+    "Relax in Child's Pose or a seated position."
+  ],
+  "contra_en": "Knee or back problems, high or low blood pressure, neck injuries."
+}
