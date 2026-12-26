@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Phalakasana",
+  "de": "Plank-Pose",
+  "en": "High Plank Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "phalakasana.jpg",
+  "working": "Arme, Schultern, Rumpf, Beine",
+  "stretch": "Fußsohlen, Handgelenke",
+  "relax": "Nacken",
+  "steps_in": [
+    "Beginne im Vierfüßlerstand, Hände unter den Schultern.",
+    "Strecke die Beine nach hinten und hebe die Knie vom Boden.",
+    "Körper bildet eine gerade Linie von Kopf bis Fersen.",
+    "Schultern weg von den Ohren, Blick nach vorne oder leicht nach unten.",
+    "Fersen aktiv, Bauch fest."
+  ],
+  "in_pose": "Gerade Linie halten, Rumpf aktiv, gleichmäßig atmen.",
+  "atem": "Ruhig und kontrolliert atmen. Die Pose für mehrere Atemzüge halten.",
+  "steps_out": [
+    "Knie langsam zum Boden senken.",
+    "Zurück in den Vierfüßlerstand kommen.",
+    "Optional in Kindpose entspannen."
+  ],
+  "contra": "Handgelenk- oder Schulterverletzungen, starke Rückenprobleme.",
+  "steps_in_en": [
+    "Start on all fours, hands under the shoulders.",
+    "Extend the legs back and lift the knees off the floor.",
+    "Body forms a straight line from head to heels.",
+    "Shoulders away from the ears, gaze forward or slightly down.",
+    "Heels active, core engaged."
+  ],
+  "in_pose_en": "Maintain the straight line, core active, breathe evenly.",
+  "atem_en": "Breathe calmly and controlled. Hold the pose for several breaths.",
+  "steps_out_en": [
+    "Slowly lower the knees to the floor.",
+    "Return to tabletop position.",
+    "Optionally relax in Child's Pose."
+  ],
+  "contra_en": "Wrist or shoulder injuries, severe back problems."
+}

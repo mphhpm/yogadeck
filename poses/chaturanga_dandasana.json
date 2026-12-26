@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Chaturanga Dandasana",
+  "de": "Vierfüßlerstabhaltung",
+  "en": "Four-Limbed Staff Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "chaturanga_dandasana.jpg",
+  "working": "Arme, Schultern, Rumpf, Beine",
+  "stretch": "Brust, Schultervorderseite",
+  "relax": "Nacken",
+  "steps_in": [
+    "Beginne in der Plank-Position, Hände unter den Schultern.",
+    "Ellbogen eng am Körper halten und langsam absenken.",
+    "Ellbogen im 90-Grad-Winkel beugen, Oberarme parallel zum Boden.",
+    "Körper bleibt in einer geraden Linie, Schultern über oder leicht vor den Ellbogen.",
+    "Blick nach vorne oder leicht nach unten."
+  ],
+  "in_pose": "Körper parallel zum Boden halten, Rumpf aktiv, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Die Pose für mehrere Atemzüge halten.",
+  "steps_out": [
+    "Entweder nach oben in die Plank-Position drücken oder",
+    "Knie zum Boden senken und in Kindpose entspannen oder",
+    "Weiter in die nach oben schauende Hundhaltung fließen."
+  ],
+  "contra": "Handgelenk-, Schulter- oder Ellbogenverletzungen, starke Rückenprobleme.",
+  "steps_in_en": [
+    "Start in plank position, hands under the shoulders.",
+    "Keep the elbows close to the body and slowly lower down.",
+    "Bend the elbows to 90 degrees, upper arms parallel to the floor.",
+    "Keep the body in a straight line, shoulders above or slightly in front of the elbows.",
+    "Gaze forward or slightly down."
+  ],
+  "in_pose_en": "Hold the body parallel to the floor, core engaged, breathe evenly.",
+  "atem_en": "Breathe calmly. Hold the pose for several breaths.",
+  "steps_out_en": [
+    "Either press up into plank or",
+    "Lower the knees and relax in Child's Pose or",
+    "Flow into Upward-Facing Dog."
+  ],
+  "contra_en": "Wrist, shoulder or elbow injuries, severe back problems."
+}
