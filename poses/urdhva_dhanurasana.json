@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Urdhva Dhanurasana",
+  "de": "Radpose",
+  "en": "Wheel Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "urdhva_dhanurasana.jpg",
+  "working": "Arme, Schultern, Beine, Rumpf",
+  "stretch": "Brust, Bauch, Hüftbeuger, Wirbelsäule",
+  "relax": "Nacken",
+  "steps_in": [
+    "Lege dich auf den Rücken, Knie gebeugt, Füße hüftbreit.",
+    "Hände neben dem Kopf aufsetzen, Finger Richtung Füße.",
+    "Beim Einatmen die Hüften und den Oberkörper nach oben drücken.",
+    "Arme und Beine strecken, Kopf entspannt hängen lassen.",
+    "Fersen können am Boden bleiben oder leicht abheben."
+  ],
+  "in_pose": "Brust öffnen, Hüften hoch, Nacken entspannt, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Beim Einatmen die Brust weiter öffnen.",
+  "steps_out": [
+    "Langsam die Arme beugen und den Rücken absenken.",
+    "Kopf und Schultern vorsichtig auf den Boden legen.",
+    "Knie zur Brust ziehen und in der Kindpose oder Bauchlage entspannen."
+  ],
+  "contra": "Handgelenk-, Schulter- oder Rückenprobleme, hoher Blutdruck, Schwangerschaft.",
+  "steps_in_en": [
+    "Lie on the back, knees bent, feet hip-width.",
+    "Place the hands beside the head, fingers pointing toward the feet.",
+    "On the inhale press the hips and torso upward.",
+    "Straighten the arms and legs, let the head hang relaxed.",
+    "Heels can stay on the ground or lift slightly."
+  ],
+  "in_pose_en": "Open the chest, hips high, neck relaxed, breathe evenly.",
+  "atem_en": "Breathe calmly. Open the chest further on the inhale.",
+  "steps_out_en": [
+    "Slowly bend the arms and lower the back.",
+    "Gently place the head and shoulders on the floor.",
+    "Draw the knees to the chest and relax in Child's Pose or prone position."
+  ],
+  "contra_en": "Wrist, shoulder or back problems, high blood pressure, pregnancy."
+}

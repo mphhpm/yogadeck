@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Ardha Hanumanasana",
+  "de": "Halbe-Spagat-Pose",
+  "en": "Half-Split Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "ardha_hanumanasana.jpg",
+  "working": "Rumpf, Standbein",
+  "stretch": "Oberschenkelrückseite des gestreckten Beins, Waden",
+  "relax": "Schultern",
+  "steps_in": [
+    "Beginne im tiefen Ausfallschritt, vorderes Bein gestreckt.",
+    "Hüften zurückschieben, bis das vordere Bein gestreckt ist.",
+    "Oberkörper über das gestreckte Bein beugen, Rücken lang halten.",
+    "Hände auf den Boden oder an das Schienbein legen.",
+    "Schultern entspannt, Blick nach vorne oder nach unten."
+  ],
+  "in_pose": "Rücken lang halten, Hüften zurück, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Beim Ausatmen weiter in die Dehnung sinken.",
+  "steps_out": [
+    "Hände unter die Schultern bringen.",
+    "Langsam aufrichten und zurück in den Ausfallschritt kommen.",
+    "Seite wechseln."
+  ],
+  "contra": "Knieprobleme, Ischias, starke Verspannungen in der Oberschenkelrückseite.",
+  "steps_in_en": [
+    "Start in a low lunge with the front leg extended.",
+    "Shift the hips back until the front leg is straight.",
+    "Fold the torso over the extended leg, keeping the back long.",
+    "Place the hands on the floor or on the shin.",
+    "Shoulders relaxed, gaze forward or down."
+  ],
+  "in_pose_en": "Keep the back long, hips back, breathe evenly.",
+  "atem_en": "Breathe calmly. Sink deeper into the stretch on the exhale.",
+  "steps_out_en": [
+    "Place the hands under the shoulders.",
+    "Slowly rise up and return to the lunge.",
+    "Switch sides."
+  ],
+  "contra_en": "Knee problems, sciatica, severe hamstring tightness."
+}

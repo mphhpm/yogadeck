@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Utkata Konasana",
+  "de": "Pferdestellung / Göttin-Pose",
+  "en": "Horse Stance / Goddess Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "utkata_konasana.jpg",
+  "working": "Oberschenkel, Gesäß, Rumpf",
+  "stretch": "Innenseite der Oberschenkel, Hüften",
+  "relax": "Schultern",
+  "steps_in": [
+    "Stehe mit weit geöffneten Beinen, Füße nach außen gedreht.",
+    "Beuge die Knie tief, sodass sie über den Füßen bleiben.",
+    "Senke das Becken Richtung Boden, Oberkörper aufrecht halten.",
+    "Handflächen vor der Brust zusammenlegen.",
+    "Schultern entspannt, Blick geradeaus."
+  ],
+  "in_pose": "Becken tief halten, Knie über den Füßen, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Beim Ausatmen das Becken weiter senken.",
+  "steps_out": [
+    "Langsam die Beine strecken und aufrichten.",
+    "Füße parallel stellen und in Tadasana kommen.",
+    "Optional die Beine ausschütteln."
+  ],
+  "contra": "Knieprobleme, Hüftverletzungen, starke Verspannungen in den Adduktoren.",
+  "steps_in_en": [
+    "Stand with legs wide apart, feet turned outward.",
+    "Bend the knees deeply so they track over the feet.",
+    "Lower the pelvis toward the ground, keep the torso upright.",
+    "Bring the palms together in front of the chest.",
+    "Shoulders relaxed, gaze straight ahead."
+  ],
+  "in_pose_en": "Keep the pelvis low, knees over the feet, breathe evenly.",
+  "atem_en": "Breathe calmly. Lower the pelvis further on the exhale.",
+  "steps_out_en": [
+    "Slowly straighten the legs and rise up.",
+    "Bring the feet parallel and return to Tadasana.",
+    "Optionally shake out the legs."
+  ],
+  "contra_en": "Knee problems, hip injuries, severe adductor tightness."
+}

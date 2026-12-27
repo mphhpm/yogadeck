@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Supta Virasana",
+  "de": "Liegende-Heldenpose",
+  "en": "Reclining Hero Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "supta_virasana.jpg",
+  "working": "Rumpf, Beine",
+  "stretch": "Oberschenkelvorderseite, Hüftbeuger",
+  "relax": "Schultern, Arme",
+  "steps_in": [
+    "Beginne in der Heldenpose (Virasana), Knie zusammen, Fersen neben den Hüften.",
+    "Langsam nach hinten lehnen, gestützt von den Ellbogen.",
+    "Schultern und Rücken vollständig auf den Boden legen.",
+    "Arme neben dem Körper auf dem Boden ablegen.",
+    "Kopf entspannt, Blick nach oben."
+  ],
+  "in_pose": "Rücken und Schultern am Boden, Knie zusammen, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Beim Ausatmen die Oberschenkel weiter dehnen.",
+  "steps_out": [
+    "Mit den Armen aufstützen und langsam aufrichten.",
+    "Zurück in die Heldenpose oder in die Kindpose kommen.",
+    "Knie und Hüften vorsichtig lockern."
+  ],
+  "contra": "Knieprobleme, Knöchelverletzungen, starke Verspannungen in den Oberschenkeln.",
+  "steps_in_en": [
+    "Start in Hero Pose (Virasana), knees together, heels beside the hips.",
+    "Slowly lean back, supported by the elbows.",
+    "Lower the shoulders and back fully onto the floor.",
+    "Place the arms on the floor beside the body.",
+    "Head relaxed, gaze upward."
+  ],
+  "in_pose_en": "Back and shoulders on the floor, knees together, breathe evenly.",
+  "atem_en": "Breathe calmly. Stretch the thighs further on the exhale.",
+  "steps_out_en": [
+    "Support with the arms and slowly sit up.",
+    "Return to Hero Pose or Child's Pose.",
+    "Gently loosen the knees and hips."
+  ],
+  "contra_en": "Knee problems, ankle injuries, severe thigh tightness."
+}

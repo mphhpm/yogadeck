@@ -1,0 +1,41 @@
+{
+  "sanskrit": "Sirsasana",
+  "de": "Kopfstand",
+  "en": "Headstand",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "sirsasana.jpg",
+  "working": "Schultern, Nacken, Rumpf, Arme",
+  "stretch": "Wirbelsäule",
+  "relax": "Beine",
+  "steps_in": [
+    "Knie dich hin und setze die Unterarme auf den Boden, Ellbogen schulterbreit.",
+    "Verschränke die Hände und setze den Scheitel des Kopfes zwischen die Hände.",
+    "Strecke die Beine und gehe mit den Füßen Richtung Kopf.",
+    "Hebe die Beine langsam nach oben, bis der Körper senkrecht steht.",
+    "Schultern aktiv weg von den Ohren, Blick geradeaus."
+  ],
+  "in_pose": "Körper in einer geraden Linie halten, gleichmäßig atmen.",
+  "atem": "Ruhig und kontrolliert atmen. Die Pose für mehrere Atemzüge halten.",
+  "steps_out": [
+    "Beine langsam und kontrolliert absenken.",
+    "Zurück in den Kindpose kommen und den Nacken entspannen.",
+    "Optional kurz in der Kindpose verweilen."
+  ],
+  "contra": "Nacken- oder Schulterverletzungen, hoher Blutdruck, Glaukom, Schwangerschaft.",
+  "steps_in_en": [
+    "Kneel and place the forearms on the floor, elbows shoulder-width.",
+    "Interlace the hands and place the crown of the head between the hands.",
+    "Extend the legs and walk the feet toward the head.",
+    "Slowly lift the legs up until the body is vertical.",
+    "Keep the shoulders active away from the ears, gaze straight ahead."
+  ],
+  "in_pose_en": "Hold the body in a straight line, breathe evenly.",
+  "atem_en": "Breathe calmly and controlled. Hold the pose for several breaths.",
+  "steps_out_en": [
+    "Lower the legs slowly and with control.",
+    "Return to Child's Pose and relax the neck.",
+    "Optionally stay in Child's Pose briefly."
+  ],
+  "contra_en": "Neck or shoulder injuries, high blood pressure, glaucoma, pregnancy."
+}
