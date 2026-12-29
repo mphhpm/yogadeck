@@ -1,0 +1,44 @@
+{
+  "sanskrit": "Dhanurasana",
+  "de": "Bogenpose",
+  "en": "Bow Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "dhanurasana.jpg",
+  "working": "Rücken, Schultern, Beine",
+  "stretch": "Brust, Bauch, Hüftbeuger",
+  "relax": "Nacken",
+  "steps_in": [
+    "Lege dich auf den Bauch, Beine gestreckt.",
+    "Beuge die Knie und greife mit den Händen die Knöchel.",
+    "Beim Einatmen die Brust und die Oberschenkel vom Boden abheben.",
+    "Körper in eine Bogenform bringen, Blick nach vorne.",
+    "Schultern entspannt, gleichmäßig atmen."
+  ],
+  "in_pose": "Brust und Oberschenkel angehoben halten, Hände fest an den Knöcheln, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Beim Einatmen die Bogenform vertiefen.",
+  "steps_out": [
+    "Langsam die Beine und die Brust absenken.",
+    "Hände von den Knöcheln lösen.",
+    "Kurz in der Bauchlage oder Kindpose entspannen."
+  ],
+  "contra": "Rückenprobleme, Schwangerschaft, hoher Blutdruck, Nackenverletzungen.",
+  "steps_in_en": [
+    "Lie on the stomach with legs extended.",
+    "Bend the knees and grasp the ankles with the hands.",
+    "On the inhale lift the chest and thighs off the floor.",
+    "Form a bow shape with the body, gaze forward.",
+    "Shoulders relaxed, breathe evenly."
+  ],
+  "in_pose_en": "Keep the chest and thighs lifted, hands firmly on the ankles, breathe evenly.",
+  "atem_en": "Breathe calmly. Deepen the bow shape on the inhale.",
+  "steps_out_en": [
+    "Slowly lower the legs and chest.",
+    "Release the hands from the ankles.",
+    "Relax briefly in prone position or Child's Pose."
+  ],
+  "contra_en": "Back problems, pregnancy, high blood pressure, neck injuries.",
+  "category": [
+    "Back Bends"
+  ]
+}

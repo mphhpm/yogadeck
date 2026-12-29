@@ -19,5 +19,9 @@
     "Hände zum Boden.",
     "Langsam aufrichten oder in Vorbeuge."
   ],
-  "contra": "Knieprobleme, akute Hüftschmerzen."
+  "contra": "Knieprobleme, akute Hüftschmerzen.",
+  "category": [
+    "Seated",
+    "Standing"
+  ]
 }

@@ -1,24 +1,44 @@
 {
   "sanskrit": "Anjaneyasana",
-  "de": "Tiefer Ausfallschritt",
-  "en": "Low Lunge",
-  "level": "Beginner",
-  "level_de": "Anfänger",
+  "de": "Halbmond-Ausfallschritt",
+  "en": "Crescent Lunge",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
   "img": "anjaneyasana.jpg",
-  "working": "vorderes Bein, Gesäß, Rumpf",
-  "stretch": "Hüftbeuger des hinteren Beins, Oberschenkel",
+  "working": "Vorderes Bein, Rumpf",
+  "stretch": "Hüftbeuger des hinteren Beins, Brust",
   "relax": "Schultern",
   "steps_in": [
-    "Aus Down-Dog oder Stand in Ausfallschritt.",
-    "Hinteres Knie absetzen.",
-    "Becken absenken.",
-    "Arme optional hoch."
+    "Beginne im Ausfallschritt, vorderes Knie über dem Knöchel.",
+    "Hinteres Bein strecken, Ferse anheben.",
+    "Oberkörper aufrichten, Arme nach oben strecken.",
+    "Hüften nach vorne schieben, um die Dehnung zu vertiefen.",
+    "Blick nach vorne oder nach oben, gleichmäßig atmen."
   ],
-  "in_pose": "Hüfte tief, vorderes Knie über Knöchel. 5–8 Atemzüge.",
-  "atem": "Einatmen: Brust öffnen. Ausatmen: Hüfte weiter absenken.",
+  "in_pose": "Hinteres Bein gestreckt, vorderes Knie stabil, Arme nach oben, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Beim Ausatmen die Hüften weiter nach vorne schieben.",
   "steps_out": [
-    "Hände zum Boden.",
-    "In Down-Dog oder stehend zurück."
+    "Arme senken und zurück in den Ausfallschritt kommen.",
+    "Hinteres Knie auf den Boden setzen oder aufrichten.",
+    "Seite wechseln."
   ],
-  "contra": "Knieverletzungen (Polster nutzen), akute Hüftprobleme."
+  "contra": "Knieprobleme, Hüftverletzungen, hoher Blutdruck.",
+  "steps_in_en": [
+    "Start in a lunge with the front knee over the ankle.",
+    "Straighten the back leg and lift the heel.",
+    "Upright the torso and raise the arms overhead.",
+    "Shift the hips forward to deepen the stretch.",
+    "Gaze forward or upward, breathe evenly."
+  ],
+  "in_pose_en": "Back leg straight, front knee stable, arms overhead, breathe evenly.",
+  "atem_en": "Breathe calmly. Shift the hips further forward on the exhale.",
+  "steps_out_en": [
+    "Lower the arms and return to the lunge.",
+    "Place the back knee on the floor or rise up.",
+    "Switch sides."
+  ],
+  "contra_en": "Knee problems, hip injuries, high blood pressure.",
+  "category": [
+    "Standing"
+  ]
 }

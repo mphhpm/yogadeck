@@ -1,0 +1,44 @@
+{
+  "sanskrit": "Padmasana",
+  "de": "Lotussitz",
+  "en": "Lotus Pose",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "padmasana.jpg",
+  "working": "Rumpf",
+  "stretch": "Hüften, Knie, Knöchel",
+  "relax": "Schultern, Arme",
+  "steps_in": [
+    "Setze dich mit überkreuzten Beinen auf den Boden.",
+    "Lege den rechten Fuß auf den linken Oberschenkel.",
+    "Lege den linken Fuß auf den rechten Oberschenkel.",
+    "Knie und Fersen möglichst eng beieinander.",
+    "Oberkörper aufrecht, Hände auf den Knien oder im Schoß."
+  ],
+  "in_pose": "Wirbelsäule lang, Schultern entspannt, gleichmäßig atmen.",
+  "atem": "Ruhig und tief atmen. Die Pose für mehrere Atemzüge halten.",
+  "steps_out": [
+    "Füße vorsichtig von den Oberschenkeln lösen.",
+    "Beine strecken und die Knie lockern.",
+    "Optional in der Kindpose oder sitzend entspannen."
+  ],
+  "contra": "Knieprobleme, Hüftverletzungen, Knöchelprobleme.",
+  "steps_in_en": [
+    "Sit on the floor with legs crossed.",
+    "Place the right foot on the left thigh.",
+    "Place the left foot on the right thigh.",
+    "Keep knees and heels as close together as possible.",
+    "Torso upright, hands on the knees or in the lap."
+  ],
+  "in_pose_en": "Spine long, shoulders relaxed, breathe evenly.",
+  "atem_en": "Breathe calmly and deeply. Hold the pose for several breaths.",
+  "steps_out_en": [
+    "Gently release the feet from the thighs.",
+    "Extend the legs and loosen the knees.",
+    "Optionally relax in Child's Pose or seated."
+  ],
+  "contra_en": "Knee problems, hip injuries, ankle problems.",
+  "category": [
+    "Seated"
+  ]
+}

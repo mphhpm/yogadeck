@@ -37,5 +37,8 @@
     "Slightly bend the knees and relax the legs.",
     "Optionally fold forward or return to a relaxed seated position."
   ],
-  "contra_en": "Acute back problems, sciatica, severe hamstring tightness."
+  "contra_en": "Acute back problems, sciatica, severe hamstring tightness.",
+  "category": [
+    "Seated"
+  ]
 }

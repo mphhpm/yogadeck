@@ -20,5 +20,9 @@
     "Auf Seite rollen.",
     "Aufrichten."
   ],
-  "contra": "Späte Schwangerschaft (Seitenlage), starke Rückenschmerzen."
+  "contra": "Späte Schwangerschaft (Seitenlage), starke Rückenschmerzen.",
+  "category": [
+    "Seated",
+    "Liegend"
+  ]
 }

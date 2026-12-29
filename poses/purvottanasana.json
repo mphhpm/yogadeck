@@ -1,0 +1,45 @@
+{
+  "sanskrit": "Purvottanasana",
+  "de": "Umgekehrte-Planke",
+  "en": "Reverse Plank",
+  "level": "Intermediate",
+  "level_de": "Mittelstufe",
+  "img": "purvottanasana.jpg",
+  "working": "Arme, Schultern, Rumpf, Beine",
+  "stretch": "Brust, Vorderseite des Körpers",
+  "relax": "Nacken",
+  "steps_in": [
+    "Setze dich mit gestreckten Beinen auf den Boden.",
+    "Hände hinter dem Körper aufsetzen, Finger Richtung Füße.",
+    "Beim Einatmen das Becken und den Körper nach oben heben.",
+    "Körper in einer geraden Linie von Schultern bis Fersen halten.",
+    "Kopf entspannt, Blick nach oben oder geradeaus."
+  ],
+  "in_pose": "Körper in gerader Linie halten, Schultern und Becken stabil, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Beim Einatmen die Brust weiter öffnen.",
+  "steps_out": [
+    "Langsam das Becken absenken und zurück auf den Boden setzen.",
+    "Hände lösen und die Handgelenke lockern.",
+    "Optional kurz in der Kindpose entspannen."
+  ],
+  "contra": "Handgelenk- oder Schulterprobleme, Nackenverletzungen, hoher Blutdruck.",
+  "steps_in_en": [
+    "Sit on the floor with legs extended.",
+    "Place the hands behind the body, fingers pointing toward the feet.",
+    "On the inhale lift the pelvis and body upward.",
+    "Hold the body in a straight line from shoulders to heels.",
+    "Head relaxed, gaze upward or straight ahead."
+  ],
+  "in_pose_en": "Keep the body in a straight line, shoulders and pelvis stable, breathe evenly.",
+  "atem_en": "Breathe calmly. Open the chest further on the inhale.",
+  "steps_out_en": [
+    "Slowly lower the pelvis and sit back on the floor.",
+    "Release the hands and loosen the wrists.",
+    "Optionally relax briefly in Child's Pose."
+  ],
+  "contra_en": "Wrist or shoulder problems, neck injuries, high blood pressure.",
+  "category": [
+    "Seated",
+    "Back Bends"
+  ]
+}

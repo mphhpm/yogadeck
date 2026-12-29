@@ -20,5 +20,9 @@
     "Zur Mitte zurückdrehen.",
     "Beine wechseln."
   ],
-  "contra": "Bandscheibenprobleme, akute Rückenschmerzen."
+  "contra": "Bandscheibenprobleme, akute Rückenschmerzen.",
+  "category": [
+    "Seated",
+    "Twists"
+  ]
 }

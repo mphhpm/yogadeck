@@ -19,5 +19,8 @@
     "Knie stützen und schließen.",
     "Beine strecken."
   ],
-  "contra": "Knie-/Hüftverletzungen, Leistenprobleme."
+  "contra": "Knie-/Hüftverletzungen, Leistenprobleme.",
+  "category": [
+    "Seated"
+  ]
 }

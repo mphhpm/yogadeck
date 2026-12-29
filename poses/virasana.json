@@ -35,5 +35,8 @@
     "Slowly come forward into tabletop or stand up.",
     "Shake out the feet and ankles."
   ],
-  "contra_en": "Knee problems, ankle injuries, severe thigh tightness."
+  "contra_en": "Knee problems, ankle injuries, severe thigh tightness.",
+  "category": [
+    "Seated"
+  ]
 }

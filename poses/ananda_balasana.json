@@ -1,0 +1,45 @@
+{
+  "sanskrit": "Ananda Balasana",
+  "de": "Glückliche-Baby-Pose",
+  "en": "Happy Baby Pose",
+  "level": "Beginner",
+  "level_de": "Anfänger",
+  "img": "ananda_balasana.jpg",
+  "working": "Rumpf, Arme",
+  "stretch": "Hüften, Innenseite der Oberschenkel, unterer Rücken",
+  "relax": "Schultern, Nacken",
+  "steps_in": [
+    "Lege dich auf den Rücken, Knie zur Brust ziehen.",
+    "Greife mit den Händen die Außenseiten der Füße.",
+    "Knie weiter als den Oberkörper öffnen, zu den Achseln ziehen.",
+    "Knöchel über die Knie bringen, Schienbeine senkrecht.",
+    "Kopf, Schultern und unterer Rücken am Boden lassen."
+  ],
+  "in_pose": "Steißbein und unterer Rücken in die Matte drücken, Füße leicht in die Hände drücken, gleichmäßig atmen.",
+  "atem": "Ruhig atmen. Beim Ausatmen die Knie weiter zu den Achseln ziehen.",
+  "steps_out": [
+    "Hände von den Füßen lösen.",
+    "Knie langsam zur Brust ziehen und dann strecken.",
+    "Optional in der Kindpose oder Bauchlage entspannen."
+  ],
+  "contra": "Knieprobleme, Nackenverletzungen, Schwangerschaft im späten Stadium.",
+  "steps_in_en": [
+    "Lie on the back and draw the knees toward the chest.",
+    "Grab the outer edges of the feet with the hands.",
+    "Open the knees wider than the torso and draw them toward the armpits.",
+    "Position the ankles above the knees so the shins are perpendicular.",
+    "Keep the head, shoulders and lower back on the floor."
+  ],
+  "in_pose_en": "Press the tailbone and lower back into the mat, push the feet lightly into the hands, breathe evenly.",
+  "atem_en": "Breathe calmly. Draw the knees further toward the armpits on the exhale.",
+  "steps_out_en": [
+    "Release the hands from the feet.",
+    "Slowly draw the knees to the chest and then extend them.",
+    "Optionally relax in Child's Pose or prone position."
+  ],
+  "contra_en": "Knee problems, neck injuries, late-stage pregnancy.",
+  "category": [
+    "Seated",
+    "Liegend"
+  ]
+}

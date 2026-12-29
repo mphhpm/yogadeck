@@ -39,5 +39,8 @@
   ],
   "in_pose_en": "Stand tall, breathe evenly, and feel the connection to the ground.",
   "atem_en": "Natural, even breathing. Lengthen on the inhale, ground on the exhale.",
-  "contra_en": "None. With low blood pressure, stand up slowly."
+  "contra_en": "None. With low blood pressure, stand up slowly.",
+  "category": [
+    "Standing"
+  ]
 }

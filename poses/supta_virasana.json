@@ -37,5 +37,10 @@
     "Return to Hero Pose or Child's Pose.",
     "Gently loosen the knees and hips."
   ],
-  "contra_en": "Knee problems, ankle injuries, severe thigh tightness."
+  "contra_en": "Knee problems, ankle injuries, severe thigh tightness.",
+  "category": [
+    "Seated",
+    "Back Bends",
+    "Liegend"
+  ]
 }

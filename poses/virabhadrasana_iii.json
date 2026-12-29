@@ -37,5 +37,9 @@
     "Return to Tadasana or Warrior I.",
     "Switch sides."
   ],
-  "contra_en": "Balance issues, ankle or knee problems, high blood pressure."
+  "contra_en": "Balance issues, ankle or knee problems, high blood pressure.",
+  "category": [
+    "Standing",
+    "Balancing"
+  ]
 }

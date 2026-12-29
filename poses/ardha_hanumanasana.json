@@ -37,5 +37,9 @@
     "Slowly rise up and return to the lunge.",
     "Switch sides."
   ],
-  "contra_en": "Knee problems, sciatica, severe hamstring tightness."
+  "contra_en": "Knee problems, sciatica, severe hamstring tightness.",
+  "category": [
+    "Seated",
+    "Forward Bends"
+  ]
 }

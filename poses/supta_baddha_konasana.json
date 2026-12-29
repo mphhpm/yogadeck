@@ -20,5 +20,9 @@
     "Knie mit Händen schließen.",
     "Beine strecken."
   ],
-  "contra": "Knie-/Hüftverletzungen (Unterstützung nutzen)."
+  "contra": "Knie-/Hüftverletzungen (Unterstützung nutzen).",
+  "category": [
+    "Seated",
+    "Liegend"
+  ]
 }

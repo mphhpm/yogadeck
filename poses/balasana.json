@@ -39,5 +39,9 @@
   ],
   "in_pose_en": "Rest, breathe into the back, let go.",
   "atem_en": "Calm, deep breathing into the back body.",
-  "contra_en": "Knee problems, late pregnancy, diarrhea."
+  "contra_en": "Knee problems, late pregnancy, diarrhea.",
+  "category": [
+    "Seated",
+    "Forward Bends"
+  ]
 }

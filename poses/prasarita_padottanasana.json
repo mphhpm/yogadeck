@@ -19,5 +19,9 @@
     "Einatmend aufrichten.",
     "Füße zusammenführen."
   ],
-  "contra": "Rückenprobleme (Knie beugen), niedriger RR (langsam aufstehen)."
+  "contra": "Rückenprobleme (Knie beugen), niedriger RR (langsam aufstehen).",
+  "category": [
+    "Standing",
+    "Forward Bends"
+  ]
 }

@@ -1,3 +1,29 @@
+"""
+Yoga Pose Card Deck Generator
+=============================
+
+Generates a print-ready PDF deck of yoga pose cards with:
+- Anatomical illustrations with color-coded muscles
+- Bilingual names (Sanskrit, German, English)
+- Step-by-step instructions and contraindications
+- Directory cards with thumbnails
+- Grouped directory by category
+- Automatic versioning with build numbers
+
+Usage:
+    python3 create_yoga_cards.py
+
+Output:
+    output/Yoga_Posen_Starter_Set_<version>.<build>.pdf
+
+Configuration:
+    theme.json      - Colors, fonts, version
+    layout.json     - Card dimensions
+    buildnumber.txt - Auto-incrementing build number
+    poses/*.json    - Pose metadata
+    images/*.jpg    - Pose illustrations
+"""
+
 #!/usr/bin/env python3
 """
 Yoga Posen Starter-Set – Print-ready Card Deck
@@ -99,8 +125,13 @@ def text_color_key(level):
 # Data loading
 # ---------------------------------------------------------------------------
 def load_poses():
+    """Load all poses from JSON files, sort by level, assign numbers."""
     poses = [load_json(p) for p in sorted(POSES_DIR.glob("*.json"))]
-    poses.sort(key=lambda p: 0 if p.get("level") == "Beginner" else 1)
+    level_order = {"beginner": 0, "intermediate": 1, "advanced": 2}
+    def sort_key(p):
+        level = str(p.get("level", "intermediate")).lower().strip()
+        return (level_order.get(level, 1), p.get("sanskrit", ""))
+    poses.sort(key=sort_key)
     for i, p in enumerate(poses, 1):
         p["num"] = i
     return poses
@@ -116,6 +147,12 @@ def get_pose_field(pose, field, lang):
 # ---------------------------------------------------------------------------
 # Card drawing
 # ---------------------------------------------------------------------------
+
+def draw_page_number(c, w, h, theme):
+    c.setFont("Helvetica", 4)
+    c.setFillColor(get_color(theme, "header_text"))
+    c.drawRightString(w - 1.5*MM, h - 2.5*MM, str(c.getPageNumber()))
+
 def draw_header(c, width, height, height_mm, bg_color, text_color, title, subtitle, theme):
     c.setFillColor(bg_color)
     c.rect(0, height - height_mm * MM, width, height_mm * MM, fill=1, stroke=0)
@@ -127,12 +164,18 @@ def draw_header(c, width, height, height_mm, bg_color, text_color, title, subtit
     c.setFont(fn, fs)
     c.drawString(theme["card"]["inset_mm"] * MM, height - 7.5 * MM, subtitle)
 
-def create_directory_card(c, w, h, poses, theme, lang, title_suffix=""):
+def create_directory_card(c, w, h, poses, theme, lang, title_suffix="", card_num=1):
+    """Create a directory card listing all poses with thumbnails."""
     inset = theme["card"]["inset_mm"] * MM
     c.setFillColor(get_color(theme, "background"))
     c.rect(0, 0, w, h, fill=1, stroke=0)
     draw_header(c, w, h, 12, get_color(theme, "header_background"),
                 get_color(theme, "header_text"), lang["title"] + title_suffix, lang["subtitle"], theme)
+    # Card number upper right
+    c.setFont("Helvetica-Bold", 5)
+    c.setFillColor(get_color(theme, "header_text"))
+    c.drawRightString(w - 1.5*MM, h - 2.5*MM, str(card_num))
+
 
     y = h - 15 * MM
     fn, fs = get_font(theme, "dir_heading")
@@ -153,12 +196,10 @@ def create_directory_card(c, w, h, poses, theme, lang, title_suffix=""):
         two_lines_h = line_h * 2
         thumb = two_lines_h * 0.9
         for p in col_poses:
-            # Number
             fn, fs = get_font(theme, "dir_entry_number")
             c.setFont(fn, fs)
             c.setFillColor(get_color(theme, "accent_working"))
             c.drawString(x, yy, f"{p['num']:02d}")
-            # Thumbnail right of number
             img_name = p.get("img") or p.get("img_cat")
             thumb_x = x + 4.0*MM
             if img_name:
@@ -169,7 +210,6 @@ def create_directory_card(c, w, h, poses, theme, lang, title_suffix=""):
                                     width=thumb, height=thumb, preserveAspectRatio=True, mask="auto")
                     except Exception:
                         pass
-            # Names right of thumbnail
             fn, fs = get_font(theme, "dir_entry_name")
             c.setFont(fn, fs)
             lc = get_color(theme, level_color_key(p["level"]))
@@ -180,7 +220,6 @@ def create_directory_card(c, w, h, poses, theme, lang, title_suffix=""):
             c.drawString(name_x, yy, p.get("de", ""))
             yy -= line_h + 1.2*MM
 
-    # Legend + version at bottom
     legend_y = 5.0 * MM
     fn, fs = get_font(theme, "dir_footer")
     c.setFont(fn, fs)
@@ -190,9 +229,109 @@ def create_directory_card(c, w, h, poses, theme, lang, title_suffix=""):
     c.drawString(inset + 9 * MM, legend_y, lang["intermediate"])
     c.setFillColor(get_color(theme, "accent_relax"))
     c.setFont(fn, 2.8)
-    c.drawCentredString(w / 2, 2.2 * MM, f"{lang['version_prefix']} {theme.get('version', '1v0.0.2')}")
+    c.drawCentredString(w / 2, 2.2 * MM, f"Version {theme.get('version', '1.1.0')}")
 
-def create_front_card(c, w, h, pose, theme, lang):
+
+def create_grouped_directory_card(c, w, h, poses, theme, lang, title_suffix="", allowed_categories=None, card_num=1):
+    """Create a directory card grouping poses by category."""
+    inset = theme["card"]["inset_mm"] * MM
+    c.setFillColor(get_color(theme, "background"))
+    c.rect(0, 0, w, h, fill=1, stroke=0)
+    draw_header(c, w, h, 12, get_color(theme, "header_background"),
+                get_color(theme, "header_text"), lang["title"] + title_suffix, "Gruppen", theme)
+    # Card number
+    c.setFont("Helvetica-Bold", 5)
+    c.setFillColor(get_color(theme, "header_text"))
+    c.drawRightString(w - 1.5*MM, h - 2.5*MM, str(card_num))
+
+    y = h - 14 * MM
+    fn, fs = get_font(theme, "dir_heading")
+    c.setFont(fn, fs)
+    c.setFillColor(get_color(theme, "text"))
+    c.drawString(inset, y, "Yoga-Gruppen")
+    y -= 2.0 * MM
+    c.setStrokeColor(get_color(theme, "line"))
+    c.line(inset, y, w - inset, y)
+    y -= 2.5 * MM
+
+    from collections import OrderedDict
+    category_order = ["Liegend", "Seated", "Standing", "Forward Bends", "Back Bends", "Balancing", "Twists", "Inversions"]
+    de_names = {
+        "Liegend": "Liegend",
+        "Seated": "Sitzend",
+        "Standing": "Stehend",
+        "Forward Bends": "Vorbeugen",
+        "Back Bends": "Rückbeugen",
+        "Balancing": "Balance",
+        "Twists": "Drehungen",
+        "Inversions": "Umkehrhaltungen",
+    }
+    category_map = OrderedDict()
+    for cat in category_order:
+        if allowed_categories is None or cat in allowed_categories:
+            category_map[cat] = []
+    for p in poses:
+        cats = p.get("category") if isinstance(p.get("category"), list) else [p.get("category")]
+        for cat in cats:
+            if cat in category_map:
+                category_map[cat].append(p)
+
+    col_width = (w - 2 * inset - 2*MM) / 2
+    entry_h = 2.6 * MM
+    heading_h = 2.8 * MM
+    category_gap = 1.5 * MM
+    col_idx = 0
+    x = inset
+    yy = y
+    bottom = 8 * MM
+
+    shown_categories = set()
+    for cat, cat_poses in category_map.items():
+        if not cat_poses or cat in shown_categories:
+            continue
+        shown_categories.add(cat)
+        needed = heading_h + len(cat_poses) * entry_h + category_gap
+        if yy - needed < bottom and col_idx == 0:
+            col_idx = 1
+            x = inset + col_width + 2*MM
+            yy = y
+        if yy - needed < bottom:
+            break
+        fn, fs = get_font(theme, "dir_heading")
+        c.setFont(fn, fs * 0.75)
+        c.setFillColor(get_color(theme, "accent_working"))
+        c.drawString(x, yy, de_names.get(cat, cat))
+        yy -= heading_h
+        for p in cat_poses:
+            fn, fs = get_font(theme, "dir_entry_number")
+            c.setFont(fn, fs * 0.7)
+            c.setFillColor(get_color(theme, "accent_working"))
+            c.drawString(x, yy, f"{p['num']:02d}")
+            img_name = p.get("img") or p.get("img_cat")
+            thumb = entry_h * 1.2
+            thumb_x = x + 3.5*MM
+            if img_name:
+                img_path = IMG_DIR / img_name
+                if img_path.exists():
+                    try:
+                        c.drawImage(ImageReader(str(img_path)), thumb_x, yy - thumb * 0.2,
+                                    width=thumb, height=thumb, preserveAspectRatio=True, mask="auto")
+                    except Exception:
+                        pass
+            fn, fs = get_font(theme, "dir_entry_name")
+            c.setFont(fn, fs * 0.65)
+            c.setFillColor(get_color(theme, "text"))
+            c.drawString(thumb_x + thumb + 0.8*MM, yy, p["sanskrit"])
+            yy -= entry_h
+        yy -= category_gap
+
+    fn, fs = get_font(theme, "dir_footer")
+    c.setFont(fn, 2.2)
+    c.setFillColor(get_color(theme, "accent_relax"))
+    c.drawCentredString(w / 2, 1.5 * MM, f"Version {theme.get('version', '1.1.0')}")
+
+def create_front_card(c, w, h, pose, theme, lang, card_num=1):
+    """Create the front side of a pose card with image and muscles."""
     inset = theme["card"]["inset_mm"] * MM
     layout = theme["layout"]
     lc = get_color(theme, level_color_key(pose["level"]))
@@ -202,6 +341,15 @@ def create_front_card(c, w, h, pose, theme, lang):
     draw_header(c, w, h, 11, lc, tc,
                 f"{pose['num']}. {pose['sanskrit']}",
                 f"{pose.get('de','')} · {pose.get('en','')}", theme)
+    # Card number upper right
+    c.setFont("Helvetica-Bold", 5)
+    c.setFillColor(tc)
+    c.drawRightString(w - 1.5*MM, h - 2.5*MM, str(card_num))
+    # Version at bottom
+    c.setFont("Helvetica", 2.5)
+    c.setFillColor(get_color(theme, "accent_relax"))
+    c.drawCentredString(w / 2, 1.5 * MM, f"Version {theme.get('version', '1.1.0')}")
+
 
     y = h - 12.5 * MM
     # Image
@@ -245,6 +393,7 @@ def create_front_card(c, w, h, pose, theme, lang):
         my -= 1.9 * MM
 
 def create_back_card(c, w, h, pose, theme, lang):
+    """Create the back side of a pose card with instructions."""
     inset = theme["card"]["inset_mm"] * MM
     layout = theme["layout"]
     lc = get_color(theme, level_color_key(pose["level"]))
@@ -367,27 +516,66 @@ def main():
 
     card_w = theme["card"]["width_mm"] * MM
     card_h = theme["card"]["height_mm"] * MM
-    version = theme.get("version", "1v1.0.3")
+    # Build number
+    build_file = Path("buildnumber.txt")
+    build = int(build_file.read_text().strip()) if build_file.exists() else 2001
+    build_file.write_text(str(build + 1))
+    base_version = theme.get("version", "1.1.0")
+    version = f"{base_version}.{build}"
+    theme["version"] = version
     output_dir = BASE_DIR / "output"
     output_dir.mkdir(exist_ok=True)
     output_path = output_dir / f"Yoga_Posen_Starter_Set_{version}.pdf"
     c = canvas.Canvas(str(output_path), pagesize=(card_w, card_h))
 
-    # Try to fit all on front; spill to back only if needed
-    # Estimate: each entry ~6.5mm with thumbnail + two lines
+    # Directory: split across as many cards as needed
     available = card_h - 18*MM - 12*MM  # header + legend space
     entry_h = 6.5 * MM
-    max_on_front = int(available / entry_h) * 2  # two columns
-    if len(poses) <= max_on_front:
-        create_directory_card(c, card_w, card_h, poses, theme, lang)
+    max_per_card = int(available / entry_h) * 2  # two columns
+    num_dir_cards = max(1, (len(poses) + max_per_card - 1) // max_per_card)
+    card_counter = 1
+    for i in range(num_dir_cards):
+        start = i * max_per_card
+        end = start + max_per_card
+        chunk = poses[start:end]
+        suffix = f" ({i+1}/{num_dir_cards})" if num_dir_cards > 1 else ""
+        create_directory_card(c, card_w, card_h, chunk, theme, lang, title_suffix=suffix, card_num=card_counter)
         c.showPage()
-    else:
-        create_directory_card(c, card_w, card_h, poses[:max_on_front], theme, lang, title_suffix=" (1/2)")
+        # Blank back side (no card number)
+        c.setFillColor(get_color(theme, "background"))
+        c.rect(0, 0, card_w, card_h, fill=1, stroke=0)
         c.showPage()
-        create_directory_card(c, card_w, card_h, poses[max_on_front:], theme, lang, title_suffix=" (2/2)")
+        card_counter += 1
+    # Grouped directory - split across multiple front cards if needed
+    category_order = ["Liegend", "Seated", "Standing", "Forward Bends", "Back Bends", "Balancing", "Twists", "Inversions"]
+    # Use 2 cards to show all categories
+    mid = 4
+    cards = [category_order[:mid], category_order[mid:]]
+    for i, card_cats in enumerate(cards):
+        # Only include poses under their primary category for this card
+        chunk_poses = []
+        for p in poses:
+            cats = p.get("category") if isinstance(p.get("category"), list) else [p.get("category")]
+            # Find the first category that matches this card
+            for cat in card_cats:
+                if cat in cats:
+                    chunk_poses.append(p)
+                    break
+        suffix = f" – Gruppen ({i+1}/2)"
+        create_grouped_directory_card(c, card_w, card_h, chunk_poses, theme, lang, title_suffix=suffix, allowed_categories=card_cats, card_num=card_counter)
         c.showPage()
-    for pose in poses:
-        create_front_card(c, card_w, card_h, pose, theme, lang)
+        # Blank back
+        c.setFillColor(get_color(theme, "background"))
+        c.rect(0, 0, card_w, card_h, fill=1, stroke=0)
+        c.showPage()
+        card_counter += 1
+
+    # Ensure pose cards start on the front side of a card
+    # pages so far: num_dir_cards + (1 if odd else 0) + 1 for grouped
+    pages_before_poses = num_dir_cards + (1 if num_dir_cards % 2 == 1 else 0) + 1
+    for idx, pose in enumerate(poses):
+        create_front_card(c, card_w, card_h, pose, theme, lang, card_num=card_counter)
+        card_counter += 1
         c.showPage()
         create_back_card(c, card_w, card_h, pose, theme, lang)
         c.showPage()

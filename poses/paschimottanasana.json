@@ -20,5 +20,9 @@
     "Einatmend aufrichten.",
     "Knie anwinkeln."
   ],
-  "contra": "Bandscheibenprobleme, starke Hamstring-Verletzungen."
+  "contra": "Bandscheibenprobleme, starke Hamstring-Verletzungen.",
+  "category": [
+    "Seated",
+    "Forward Bends"
+  ]
 }

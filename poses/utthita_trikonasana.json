@@ -20,5 +20,9 @@
     "Aufrichten.",
     "Beine parallel."
   ],
-  "contra": "Nackenprobleme, niedriger Blutdruck, Knie-/Hüftverletzungen."
+  "contra": "Nackenprobleme, niedriger Blutdruck, Knie-/Hüftverletzungen.",
+  "category": [
+    "Standing",
+    "Balancing"
+  ]
 }

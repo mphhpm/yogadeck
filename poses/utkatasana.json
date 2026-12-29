@@ -39,5 +39,8 @@
   ],
   "in_pose_en": "Sit back, lift the chest, keep the heels grounded.",
   "atem_en": "Steady breathing. Do not hold the breath.",
-  "contra_en": "Knee problems, low blood pressure."
+  "contra_en": "Knee problems, low blood pressure.",
+  "category": [
+    "Standing"
+  ]
 }

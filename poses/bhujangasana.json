@@ -39,5 +39,8 @@
   ],
   "in_pose_en": "Open the chest, keep the shoulders relaxed, gaze forward.",
   "atem_en": "Inhale to lift, exhale to lower or hold with steady breath.",
-  "contra_en": "Back injuries, pregnancy, carpal tunnel."
+  "contra_en": "Back injuries, pregnancy, carpal tunnel.",
+  "category": [
+    "Back Bends"
+  ]
 }

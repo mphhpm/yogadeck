@@ -39,5 +39,8 @@
   ],
   "in_pose_en": "Hold the lunge, keep the front knee aligned, gaze steady.",
   "atem_en": "Steady breathing. Do not hold the breath.",
-  "contra_en": "Knee or hip problems, high blood pressure."
+  "contra_en": "Knee or hip problems, high blood pressure.",
+  "category": [
+    "Standing"
+  ]
 }

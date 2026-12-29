@@ -1,6 +1,6 @@
 {
   "name": "Default Yoga Card Theme",
-  "version": "1.0.6",
+  "version": "1.1.0",
   "colors": {
     "background": "#FFFFFF",
     "text": "#111111",
@@ -19,95 +19,95 @@
   },
   "fonts": {
     "dir_title": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 8.5
     },
     "dir_subtitle": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 6
     },
     "dir_heading": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 5.5
     },
     "dir_entry_number": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 4.0
     },
     "dir_entry_name": {
-      "name": "LiberationSans",
+      "name": "Helvetica",
       "size": 3.6
     },
     "dir_badge": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 3.0
     },
     "dir_footer": {
-      "name": "LiberationSans",
+      "name": "Helvetica",
       "size": 3.4
     },
     "header_title": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 6.2
     },
     "header_title_long": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 5.6
     },
     "header_subtitle": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 4.2
     },
     "level_badge": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 3.6
     },
     "section_title": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 5.0
     },
     "body": {
-      "name": "LiberationSans",
+      "name": "Helvetica",
       "size": 3.7
     },
     "muscle_title": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 4.2
     },
     "muscle_body": {
-      "name": "LiberationSans",
+      "name": "Helvetica",
       "size": 3.3
     },
     "back_header_title": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 5.8
     },
     "back_header_sub": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 3.6
     },
     "footer_title": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 3.8
     },
     "footer_body": {
-      "name": "LiberationSans",
+      "name": "Helvetica",
       "size": 3.3
     },
     "sun_title": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 6.2
     },
     "sun_subtitle": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 4.2
     },
     "sun_section": {
-      "name": "LiberationSans-Bold",
+      "name": "Helvetica-Bold",
       "size": 4.4
     },
     "sun_body": {
-      "name": "LiberationSans",
+      "name": "Helvetica",
       "size": 3.5
     }
   },

@@ -39,5 +39,9 @@
   ],
   "in_pose_en": "Lengthen the spine, press the heels down, breathe evenly.",
   "atem_en": "Inhale lengthen, exhale deepen the pose.",
-  "contra_en": "Wrist, shoulder or hamstring injuries, high blood pressure, late pregnancy."
+  "contra_en": "Wrist, shoulder or hamstring injuries, high blood pressure, late pregnancy.",
+  "category": [
+    "Standing",
+    "Forward Bends"
+  ]
 }
