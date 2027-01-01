@@ -116,7 +116,7 @@ def wrap_text(text, font, size, max_width, c):
     return lines
 
 def level_color_key(level):
-    return "level_intermediate" if level == "Intermediate" else "level_beginner"
+    return "level_intermediate" if str(level).lower() == "intermediate" else "level_beginner"
 
 def text_color_key(level):
     return "level_text_dark" if level == "Intermediate" else "level_text_light"
@@ -277,9 +277,9 @@ def create_grouped_directory_card(c, w, h, poses, theme, lang, title_suffix="", 
                 category_map[cat].append(p)
 
     col_width = (w - 2 * inset - 2*MM) / 2
-    entry_h = 2.6 * MM
-    heading_h = 2.8 * MM
-    category_gap = 1.5 * MM
+    entry_h = 2.2 * MM
+    heading_h = 2.4 * MM
+    category_gap = 1.0 * MM
     col_idx = 0
     x = inset
     yy = y
@@ -549,8 +549,8 @@ def main():
     # Grouped directory - split across multiple front cards if needed
     category_order = ["Liegend", "Seated", "Standing", "Forward Bends", "Back Bends", "Balancing", "Twists", "Inversions"]
     # Use 2 cards to show all categories
-    mid = 4
-    cards = [category_order[:mid], category_order[mid:]]
+    chunk_size = 3
+    cards = [category_order[i:i+chunk_size] for i in range(0, len(category_order), chunk_size)]
     for i, card_cats in enumerate(cards):
         # Only include poses under their primary category for this card
         chunk_poses = []
@@ -561,7 +561,7 @@ def main():
                 if cat in cats:
                     chunk_poses.append(p)
                     break
-        suffix = f" – Gruppen ({i+1}/2)"
+        suffix = f" – Gruppen ({i+1}/{len(cards)})"
         create_grouped_directory_card(c, card_w, card_h, chunk_poses, theme, lang, title_suffix=suffix, allowed_categories=card_cats, card_num=card_counter)
         c.showPage()
         # Blank back
